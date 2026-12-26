@@ -31,19 +31,34 @@ def export_static_site(max_runs: int = 8) -> dict:
     all_runs = [r for r in get_runs(limit=max_runs) if r["status"] == "completed"]
     current_run = get_latest_completed_run()
 
-    runs_payload = []
+    # Reuse previously exported guides from docs/data.json (important in GitHub Actions where DB is fresh)
+    out_file = DOCS_DIR / "data.json"
     guides_map = {}
+    if out_file.exists():
+        try:
+            prev_payload = json.loads(out_file.read_text(encoding="utf-8"))
+            guides_map = dict(prev_payload.get("guides") or {})
+        except Exception:
+            guides_map = {}
+
+    runs_payload = []
     for run in all_runs:
         rid = run["id"]
         items = get_curated_items(rid)
         raw = get_raw_candidates(rid)
         for it in items:
             key = it["item_key"]
-            if key not in guides_map:
-                try:
-                    guides_map[key] = generate_implementation_guide(key, force_refresh=False)
-                except Exception as exc:
-                    print(f"[Export] Guide skipped for {key}: {exc}")
+            if key in guides_map:
+                continue
+            try:
+                # Generate LLM guides for S-Pick/A-Featured using fast BASIC model;
+                # use instant structured guide for B-Watchlist/Hold to keep workflow under ~2 min.
+                use_llm = it.get("tier") in ("S-Pick", "A-Featured")
+                guides_map[key] = generate_implementation_guide(
+                    key, force_refresh=False, use_llm=use_llm
+                )
+            except Exception as exc:
+                print(f"[Export] Guide skipped for {key}: {exc}")
         runs_payload.append(
             {
                 "run": run,
@@ -61,7 +76,6 @@ def export_static_site(max_runs: int = 8) -> dict:
         "guides": guides_map,
     }
 
-    out_file = DOCS_DIR / "data.json"
     out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
         f"[Export] docs/data.json 생성 완료 "

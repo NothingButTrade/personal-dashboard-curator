@@ -18,6 +18,7 @@ concurrency:
 jobs:
   crawl-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -59,6 +60,7 @@ jobs:
           if [ -n "$(git status --porcelain docs/)" ]; then
             git add docs/
             git commit -m "chore: weekly AI dashboard curation update"
+            git pull --rebase -X theirs origin main || true
             git push
           else
             echo "No changes in docs/"

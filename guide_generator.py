@@ -3,9 +3,9 @@ from __future__ import annotations
 from typing import Any
 from urllib.parse import quote_plus
 
-from config import DISCOVERY_HUBS, EDITOR_LLM_MODEL, EDITOR_THINKING_LEVEL
+from config import BASIC_LLM_MODEL, BASIC_THINKING_LEVEL, DISCOVERY_HUBS
 from db import get_curated_item_by_key, get_saved_guide, save_guide
-from llm_client import call_editor_llm_json, is_llm_configured
+from llm_client import call_basic_llm_json, is_llm_configured
 
 
 def _build_search_links(item: dict[str, Any]) -> dict[str, list[dict[str, str]]]:
@@ -134,7 +134,11 @@ def _heuristic_guide(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def generate_implementation_guide(item_key: str, force_refresh: bool = False) -> dict[str, Any]:
+def generate_implementation_guide(
+    item_key: str,
+    force_refresh: bool = False,
+    use_llm: bool = True,
+) -> dict[str, Any]:
     item = get_curated_item_by_key(item_key)
     if not item:
         raise ValueError(f"항목을 찾을 수 없습니다: {item_key}")
@@ -146,7 +150,7 @@ def generate_implementation_guide(item_key: str, force_refresh: bool = False) ->
 
     base_links = _build_search_links(item)
 
-    if is_llm_configured():
+    if use_llm and is_llm_configured():
         prompt = f"""
 사용자가 아래 큐레이션 항목을 직접 구현하거나 응용하려고 합니다.
 관련 기술 스택, 단계별 구축 방법, 바로 써볼 수 있는 아키텍처/코딩 프롬프트 팁을 한국어로 정리해 JSON 객체로 반환하세요.
@@ -168,7 +172,7 @@ def generate_implementation_guide(item_key: str, force_refresh: bool = False) ->
   "starter_prompts": ["AI 코딩 도구에 바로 붙여넣을 프롬프트 1", "프롬프트 2"]
 }}
 """
-        llm_guide = call_editor_llm_json(
+        llm_guide = call_basic_llm_json(
             prompt,
             system_instruction="당신은 실전 풀스택·AI 자동화 아키텍트입니다. 반드시 유효한 JSON 객체만 반환하세요.",
         )
@@ -180,7 +184,7 @@ def generate_implementation_guide(item_key: str, force_refresh: bool = False) ->
                 "starter_prompts": list(llm_guide.get("starter_prompts", []))[:3],
                 "links": base_links,
             }
-            generated_by = f"{EDITOR_LLM_MODEL} ({EDITOR_THINKING_LEVEL})"
+            generated_by = f"{BASIC_LLM_MODEL} ({BASIC_THINKING_LEVEL})"
             save_guide(item_key, item["title"], guide, generated_by)
             return {
                 "item_key": item_key,
