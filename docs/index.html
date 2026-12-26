@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주간 AI 대시보드 · 에이전트 큐레이션 허브</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <h1>주간 AI 대시보드 · 에이전트 큐레이션</h1>
+          <p class="subtitle">Agent 1 (GitHub) + Agent 2 (워크플로우 템플릿) → Editor Agent 비판적 최종 심사 · GitHub Pages</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <select id="runSelect" class="select-control" title="주차별 실행 이력 선택"></select>
+        <button id="modelInfoBtn" class="btn btn-ghost">🤖 모델 · 비용 비교</button>
+        <button id="runInfoBtn" class="btn btn-primary">🔄 주간 자동 업데이트 안내</button>
+      </div>
+    </header>
+
+    <section class="summary-grid">
+      <div class="stat-card editorial-card">
+        <div class="card-label">
+          <span>EDITOR'S WEEKLY BRIEF</span>
+          <span id="weekBadge" class="badge badge-neutral">-</span>
+        </div>
+        <p id="editorialHeadline" class="editorial-headline">
+          데이터를 불러오는 중입니다...
+        </p>
+        <div id="modelChips" class="chip-row"></div>
+      </div>
+      <div class="stat-card kpi-card">
+        <div class="kpi-value" id="kpiAgent1">0</div>
+        <div class="kpi-label">1. GitHub 수집 후보</div>
+      </div>
+      <div class="stat-card kpi-card">
+        <div class="kpi-value" id="kpiAgent2">0</div>
+        <div class="kpi-label">2. 템플릿 수집 후보</div>
+      </div>
+      <div class="stat-card kpi-card accent">
+        <div class="kpi-value" id="kpiSPick">0</div>
+        <div class="kpi-label">S-Pick · 이번 주 필수</div>
+      </div>
+      <div class="stat-card kpi-card bookmark-kpi">
+        <div class="kpi-value" id="kpiBookmarks">0</div>
+        <div class="kpi-label">내 선택 / 북마크</div>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <div class="view-tabs">
+        <button class="tab-btn active" data-view="curated">에디터 최종 큐레이션</button>
+        <button class="tab-btn" data-view="raw">Agent 1·2 원본 평가 비교</button>
+      </div>
+      <div class="filters">
+        <select id="tierFilter" class="select-control">
+          <option value="ALL">등급: 전체</option>
+          <option value="S-Pick">S-Pick · 이번 주 필수</option>
+          <option value="A-Featured">A-Featured · 강력 추천</option>
+          <option value="B-Watchlist">B-Watchlist · 관심 후보</option>
+          <option value="Hold">Hold · 보류/참고</option>
+          <option value="BOOKMARKED">★ 내 선택 항목만</option>
+        </select>
+        <select id="sourceFilter" class="select-control">
+          <option value="ALL">소스: 전체 (1+2)</option>
+          <option value="github">1. GitHub</option>
+          <option value="template">2. 워크플로우·템플릿</option>
+        </select>
+        <select id="sortSelect" class="select-control">
+          <option value="rank">정렬: 에디터 배치 순</option>
+          <option value="total">정렬: 총점 높은 순</option>
+          <option value="tech">정렬: 기술 점수 순</option>
+          <option value="convenience">정렬: 편의성 점수 순</option>
+          <option value="completeness">정렬: 완성도 점수 순</option>
+        </select>
+        <input id="searchInput" type="search" class="search-input" placeholder="이름, 태그, 설명 검색..." />
+      </div>
+    </section>
+
+    <main id="itemsContainer" class="cards-grid"></main>
+    <main id="rawContainer" class="raw-table-wrap hidden"></main>
+  </div>
+
+  <!-- 구현 가이드 & 참고 소스/영상 모달 -->
+  <div id="guideModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="guideModal"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-accent">구현 가이드 · 참고 소스 &amp; 영상</span>
+          <h2 id="guideTitle">항목명</h2>
+          <p id="guideMeta" class="muted"></p>
+        </div>
+        <button class="icon-btn" data-close="guideModal" aria-label="닫기">✕</button>
+      </div>
+      <div id="guideBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 모델 & 비용 비교 모달 -->
+  <div id="modelModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="modelModal"></div>
+    <div class="modal-panel modal-sm">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-neutral">에이전트 LLM 아키텍처</span>
+          <h2>모델 구성 · 비용 비교</h2>
+        </div>
+        <button class="icon-btn" data-close="modelModal" aria-label="닫기">✕</button>
+      </div>
+      <div id="modelModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- GitHub Actions 자동 업데이트 안내 모달 -->
+  <div id="runInfoModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="runInfoModal"></div>
+    <div class="modal-panel modal-sm">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-accent">GitHub Actions</span>
+          <h2>주간 자동 크롤링 &amp; 수동 실행</h2>
+        </div>
+        <button class="icon-btn" data-close="runInfoModal" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0;font-size:13.5px;color:#e2e8f0">
+          이 대시보드는 <strong>GitHub Pages 정적 사이트</strong>로 배포됩니다.
+          매주 <strong>월요일 오전 09:00 (KST)</strong> GitHub Actions가 자동으로 Agent 1·2 크롤링 및 Editor 심사를 수행해 <code>docs/data.json</code>을 업데이트하고 재배포합니다.
+        </p>
+        <div class="guide-section">
+          <h3>지금 바로 수동 갱신하는 방법</h3>
+          <ol class="step-list">
+            <li>GitHub 저장소의 <strong>Actions</strong> 탭으로 이동합니다.</li>
+            <li>좌측에서 <strong>Weekly AI Dashboard Curation &amp; Pages Deploy</strong> 워크플로우를 선택합니다.</li>
+            <li>우측 <strong>Run workflow</strong> 버튼을 눌러 즉시 실행합니다.</li>
+          </ol>
+        </div>
+        <div class="guide-section">
+          <h3>LLM 심층 심사 활성화 (선택)</h3>
+          <p class="muted">
+            저장소 <strong>Settings → Secrets and variables → Actions</strong>에 <code>GEMINI_API_KEY</code>를 등록하면 매주 <code>gemini-helium (xhigh)</code> 모델이 심층 비평과 맞춤 구현 가이드를 생성합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

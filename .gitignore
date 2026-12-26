@@ -1,5 +1,22 @@
-﻿.env
+﻿# API keys & local environment
+.env
+.env.local
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local SQLite DB (GitHub Pages uses docs/data.json instead)
 data/curation.db
 data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

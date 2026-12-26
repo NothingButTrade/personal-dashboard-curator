@@ -1,0 +1,77 @@
+name: Weekly AI Dashboard Curation & Pages Deploy
+
+on:
+  schedule:
+    # 매주 월요일 09:00 KST (00:00 UTC)
+    - cron: "0 0 * * 1"
+  workflow_dispatch: # GitHub Actions 탭에서 수동 즉시 실행 가능
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-curation"
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run weekly crawling & editorial curation pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BASIC_LLM_MODEL: gemini-2.5-flash
+          BASIC_THINKING_LEVEL: low
+          EDITOR_LLM_MODEL: gemini-helium
+          EDITOR_THINKING_LEVEL: xhigh
+        run: python scheduler.py --run-now
+
+      - name: Export static dashboard data (docs/data.json)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EDITOR_LLM_MODEL: gemini-helium
+          EDITOR_THINKING_LEVEL: xhigh
+        run: python export_static.py
+
+      - name: Commit updated docs/data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            git add docs/
+            git commit -m "chore: weekly AI dashboard curation update"
+            git push
+          else
+            echo "No changes in docs/"
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "docs"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
