@@ -2,7 +2,7 @@ name: Weekly AI Dashboard Curation & Pages Deploy
 
 on:
   schedule:
-    # 매주 월요일 09:00 KST (00:00 UTC)
+    # 매주 월요일 09:12 KST (00:00 UTC)
     - cron: "0 0 * * 1"
   workflow_dispatch: # GitHub Actions 탭에서 수동 즉시 실행 가능
 
