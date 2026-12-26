@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:51:47",
+  "generated_at": "2026-12-26T15:24:58",
   "current_run_id": 1,
   "tiers": [
     {
@@ -69,104 +69,23 @@
     {
       "run": {
         "id": 1,
-        "started_at": "2026-12-26T17:56:44",
-        "finished_at": "2026-12-26T17:57:05",
+        "started_at": "2026-12-26T15:22:18",
+        "finished_at": "2026-12-26T15:24:48",
         "status": "completed",
         "week_label": "2026-W52",
         "basic_model": "gemini-2.5-flash",
         "editor_model": "gemini-helium",
         "editor_thinking_level": "xhigh",
-        "agent1_count": 13,
-        "agent2_count": 13,
-        "curated_count": 26,
-        "mode": "heuristic",
-        "summary": "[휴리스틱 심사 모드] Agent 1(GitHub) 13개 + Agent 2(템플릿) 13개 후보를 비판적 기준(기술 35%·편의성 35%·완성도 30%)으로 재평가하여 S-Pick 4건, A-Featured 10건으로 최종 배치했습니다. (`.env`에 GEMINI_API_KEY 설정 시 gemini-helium xhigh 모델이 심층 비평을 수행합니다.)",
+        "agent1_count": 18,
+        "agent2_count": 16,
+        "curated_count": 34,
+        "mode": "llm",
+        "summary": "이번 주 큐레이션은 스타 수와 '트렌딩' 거품을 걷어내고, 당장 개인 대시보드·정보 포탈·업무 자동화에 투입할 수 있는 실전형 도구에 집중했습니다. GitHub의 검증된 셀프호스팅 인프라(n8n·Immich)와 템플릿 갤러리의 즉시 실행형 플랫폼(Dify·Streamlit)을 S-Pick으로 균형 있게 배치하고, 설명이 모호한 초대형 에이전트나 정적 데모·고위험 자동매매 프로젝트는 냉정하게 하위 등급으로 조정했습니다.",
         "error": ""
       },
       "items": [
         {
           "id": 1,
-          "run_id": 1,
-          "item_key": "6a4ccdb20d9765a0",
-          "title": "Significant-Gravitas/AutoGPT",
-          "url": "https://github.com/Significant-Gravitas/AutoGPT",
-          "source_group": "github",
-          "source_platform": "GitHub Topic (workflow-automation)",
-          "category": "개인 대시보드·포탈",
-          "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "initial_tech": 9.8,
-          "initial_convenience": 8.4,
-          "initial_completeness": 9.8,
-          "tech_score": 9.8,
-          "convenience_score": 8.4,
-          "completeness_score": 9.8,
-          "total_score": 9.31,
-          "tier": "S-Pick",
-          "rank_order": 1,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(9.8)·편의성(8.4)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "agentic-ai",
-            "agentic-workflow",
-            "agents",
-            "ai",
-            "ai-agent-builder",
-            "ai-agents"
-          ],
-          "metrics": {
-            "stars": 188730,
-            "forks": 45753,
-            "open_issues": 766,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:55:18Z",
-            "has_license": true
-          }
-        },
-        {
-          "id": 2,
-          "run_id": 1,
-          "item_key": "d7e9d48e24067f39",
-          "title": "immich-app/immich",
-          "url": "https://github.com/immich-app/immich",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Typescript)",
-          "category": "개인 대시보드·포탈",
-          "description": "High performance self-hosted photo and video management solution.",
-          "initial_tech": 9.7,
-          "initial_convenience": 8.4,
-          "initial_completeness": 9.8,
-          "tech_score": 9.7,
-          "convenience_score": 8.4,
-          "completeness_score": 9.5,
-          "total_score": 9.18,
-          "tier": "S-Pick",
-          "rank_order": 2,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(9.7)·편의성(8.4)·완성도(9.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "typescript",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 124170,
-            "forks": 0,
-            "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 3,
           "run_id": 1,
           "item_key": "f791d596ac0483f5",
           "title": "n8n-io/n8n",
@@ -175,22 +94,22 @@
           "source_platform": "GitHub Topic (workflow-automation)",
           "category": "개인 대시보드·포탈",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "initial_tech": 9.4,
-          "initial_convenience": 8.4,
-          "initial_completeness": 9.8,
-          "tech_score": 9.4,
-          "convenience_score": 8.4,
-          "completeness_score": 9.8,
-          "total_score": 9.17,
-          "tier": "A-Featured",
-          "rank_order": 3,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(9.4)·편의성(8.4)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "쉬움",
+          "initial_tech": 9.6,
+          "initial_convenience": 9.4,
+          "initial_completeness": 9.5,
+          "tech_score": 9.5,
+          "convenience_score": 9.1,
+          "completeness_score": 9.5,
+          "total_score": 9.36,
+          "tier": "S-Pick",
+          "rank_order": 1,
+          "editor_summary": "개인·팀 업무 자동화와 AI 에이전트 오케스트레이션의 사실상 표준 허브입니다.",
+          "editor_strengths": "400개 이상의 네이티브 연동 노드, 시각적 빌더와 커스텀 코드의 매끄러운 결합, 셀프호스팅·활발한 업데이트(최근 푸시 지속)와 방대한 템플릿 생태계가 강점입니다.",
+          "editor_risks": "초기 Docker·리버스프록시·인증 세팅과 워크플로우가 커질 때의 디버깅 비용, 라이선스(Fair-code)상 상용 재배포 제약 확인이 필요합니다.",
+          "best_for": "뉴스 요약·알림·API 연동을 하나의 셀프호스팅 자동화 엔진으로 통합하려는 실무자",
+          "difficulty": "보통",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "ai",
             "apis",
@@ -200,95 +119,160 @@
             "development"
           ],
           "metrics": {
-            "stars": 215583,
+            "stars": 215619,
             "forks": 62003,
-            "open_issues": 1177,
+            "open_issues": 1178,
             "language": "TypeScript",
-            "pushed_at": "2026-12-26T08:29:54Z",
+            "pushed_at": "2026-12-26T15:02:56Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 2,
+          "run_id": 1,
+          "item_key": "da3220666e74d3ef",
+          "title": "Dify (RAG·멀티 에이전트 템플릿 플랫폼)",
+          "url": "https://github.com/langgenius/dify",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "category": "RAG·지식 포탈",
+          "description": "시각적 워크플로우로 RAG 기반 개인 지식 포탈·챗봇·에이전트를 빠르게 구축하고 템플릿을 바로 배포할 수 있는 오픈소스 플랫폼.",
+          "initial_tech": 9.3,
+          "initial_convenience": 9.5,
+          "initial_completeness": 9.4,
+          "tech_score": 9.2,
+          "convenience_score": 9.3,
+          "completeness_score": 9.3,
+          "total_score": 9.27,
+          "tier": "S-Pick",
+          "rank_order": 2,
+          "editor_summary": "RAG 기반 개인 지식 포탈과 멀티 에이전트 챗봇을 가장 빠르게 배포할 수 있는 로코드 플랫폼입니다.",
+          "editor_strengths": "문서 인덱싱·프롬프트 관리·시각적 워크플로우·API 배포가 한곳에 통합되어 있으며, 검증된 템플릿을 복제해 즉시 업무에 투입할 수 있습니다.",
+          "editor_risks": "로컬 LLM 및 벡터 DB까지 함께 운영하면 서버 메모리 요구량이 늘어나고, 복잡한 외부 시스템 연동은 n8n 같은 자동화 툴과 병행해야 효율적입니다.",
+          "best_for": "사내 문서·개인 노트를 검색 가능한 AI 지식 포탈로 구축하려는 기획자·개발자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "dify",
+            "rag",
+            "workflow",
+            "multi-agent",
+            "low-code"
+          ],
+          "metrics": {
+            "stars": 163744
+          }
+        },
+        {
+          "id": 3,
+          "run_id": 1,
+          "item_key": "d7e9d48e24067f39",
+          "title": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Typescript)",
+          "category": "개인 대시보드·포탈",
+          "description": "High performance self-hosted photo and video management solution.",
+          "initial_tech": 9.5,
+          "initial_convenience": 9.2,
+          "initial_completeness": 9.6,
+          "tech_score": 9.4,
+          "convenience_score": 8.9,
+          "completeness_score": 9.4,
+          "total_score": 9.22,
+          "tier": "S-Pick",
+          "rank_order": 3,
+          "editor_summary": "셀프호스팅 개인 미디어 포탈 분야에서 대체 불가능한 완성도를 보여주는 핵심 프로젝트입니다.",
+          "editor_strengths": "빠른 모바일 앱 백업, 깔끔한 웹 대시보드, 로컬 AI 얼굴·객체 검색 등 상용 클라우드에 버금가는 실사용 완성도와 지속적 유지보수를 갖췄습니다.",
+          "editor_risks": "스토리지 백업 전략·하드웨어 가속 설정 등 운영 책임이 따르며, 업무 자동화나 뉴스·지식 수집 목적과는 직접적인 거리가 있습니다.",
+          "best_for": "구글 포토를 대체할 안정적인 셀프호스팅 개인 미디어 아카이브가 필요한 사용자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "typescript",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 124217,
+            "forks": 0,
+            "language": "Typescript",
+            "pushed_at": "2026-12-26T15:22:21.141905+00:00",
             "has_license": true
           }
         },
         {
           "id": 4,
           "run_id": 1,
-          "item_key": "e59462dc6003df0a",
-          "title": "awesome-selfhosted/awesome-selfhosted",
-          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-          "source_group": "github",
-          "source_platform": "GitHub Awesome",
+          "item_key": "1d43582efa98bb66",
+          "title": "streamlit/streamlit",
+          "url": "https://github.com/streamlit/streamlit",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
           "category": "개인 대시보드·포탈",
-          "description": "직접 배포 가능한 개인용 대시보드(Homarr, Homepage, Glance), RSS 수집기, 자동화 도구 총정리 저장소.",
-          "initial_tech": 9.8,
-          "initial_convenience": 8.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.8,
-          "convenience_score": 8.0,
-          "completeness_score": 9.8,
-          "total_score": 9.17,
-          "tier": "A-Featured",
+          "description": "Streamlit — The agent-native framework for data apps and dashboards.",
+          "initial_tech": 9.0,
+          "initial_convenience": 9.5,
+          "initial_completeness": 9.5,
+          "tech_score": 9.0,
+          "convenience_score": 9.4,
+          "completeness_score": 9.4,
+          "total_score": 9.26,
+          "tier": "S-Pick",
           "rank_order": 4,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(9.8)·편의성(8.0)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
+          "editor_summary": "파이썬 코드 몇 줄로 데이터·AI 대시보드와 에이전트 UI를 즉시 띄우는 표준 프레임워크입니다.",
+          "editor_strengths": "프론트엔드 지식 없이도 빠르게 인터랙티브 대시보드를 만들 수 있고, 풍부한 커뮤니티 컴포넌트와 즉시 참고 가능한 예제 생태계가 압도적입니다.",
+          "editor_risks": "다중 사용자 권한 관리·복잡한 상태 유지·고도화된 UI 커스터마이징에는 한계가 있어 대규모 상용 포탈에는 적합하지 않습니다.",
+          "best_for": "내부 지표 모니터링이나 AI 프로토타입 대시보드를 빠르게 구현하려는 파이썬 사용자",
+          "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
-            "self-hosted",
+            "streamlit",
+            "python",
             "dashboard",
-            "awesome",
-            "portal"
+            "mini-app"
           ],
           "metrics": {
-            "stars": 220000,
-            "forks": 10000,
-            "language": "Markdown",
-            "pushed_at": "2026-12-26T08:56:57.128268+00:00",
-            "has_license": true
+            "stars": 46977
           }
         },
         {
           "id": 5,
           "run_id": 1,
-          "item_key": "679704dff7f1d8ac",
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "source_group": "github",
-          "source_platform": "GitHub Topic (ai-agent)",
-          "category": "AI 에이전트",
-          "description": "The agent that grows with you",
-          "initial_tech": 9.8,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "total_score": 8.82,
+          "item_key": "0ee82cf42bfc6572",
+          "title": "Langflow (드래그&드롭 AI 에이전트 빌더)",
+          "url": "https://github.com/langflow-ai/langflow",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "category": "RAG·지식 포탈",
+          "description": "파이썬 기반 시각적 에이전트·RAG 파이프라인 빌더. 설치 없이도 템플릿 구조를 한눈에 파악하고 API로 즉시 연결 가능.",
+          "initial_tech": 9.2,
+          "initial_convenience": 9.0,
+          "initial_completeness": 9.2,
+          "tech_score": 9.0,
+          "convenience_score": 8.7,
+          "completeness_score": 8.8,
+          "total_score": 8.83,
           "tier": "A-Featured",
           "rank_order": 5,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.8)·편의성(7.0)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
+          "editor_summary": "파이썬 친화적 구조로 RAG·에이전트 파이프라인을 시각적으로 설계하고 API화하기 좋은 빌더입니다.",
+          "editor_strengths": "드래그앤드롭 노드 구성으로 파이프라인 흐름을 직관적으로 파악할 수 있고, 파이썬 커스텀 컴포넌트 확장이 Dify보다 유연합니다.",
+          "editor_risks": "Dify와 영역이 상당 부분 겹치며, 완성된 대시보드 UI보다는 백엔드 API·파이프라인 설계 쪽에 무게가 실려 있어 최종 사용자 화면은 별도 구성이 필요합니다.",
+          "best_for": "시각적 프로토타이핑과 파이썬 커스텀 코드를 병행하려는 AI 엔지니어",
           "difficulty": "보통",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
-            "ai",
-            "ai-agent",
-            "ai-agents",
-            "anthropic",
-            "chatgpt",
-            "claude"
+            "langflow",
+            "python",
+            "rag",
+            "visual-builder",
+            "agent"
           ],
           "metrics": {
-            "stars": 276312,
-            "forks": 63430,
-            "open_issues": 59128,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:45:40Z",
-            "has_license": true
+            "stars": 157523
           }
         },
         {
@@ -301,22 +285,22 @@
           "source_platform": "GitHub Topic (ai-agent)",
           "category": "MCP 서버·연동",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "initial_tech": 9.8,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "total_score": 8.82,
+          "initial_tech": 9.2,
+          "initial_convenience": 9.0,
+          "initial_completeness": 8.9,
+          "tech_score": 8.8,
+          "convenience_score": 8.4,
+          "completeness_score": 8.1,
+          "total_score": 8.45,
           "tier": "A-Featured",
           "rank_order": 6,
-          "editor_summary": "[에디터 심사] MCP 서버·연동 영역에서 기술(9.8)·편의성(7.0)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
+          "editor_summary": "유료 API 없이 주요 소셜·콘텐츠 플랫폼을 단일 CLI로 읽는 에이전트 정보 수집 인프라입니다.",
+          "editor_strengths": "X(트위터)·Reddit·YouTube·GitHub 등 개인 정보 포탈에 필수적인 소스를 API 비용 부담 없이 AI 에이전트에 연결할 수 있습니다.",
+          "editor_risks": "플랫폼 UI 변경·봇 차단 정책·약관 이슈에 구조적으로 취약해 장기 운영 시 수집 파이프라인이 갑작스럽게 중단될 위험이 큽니다.",
+          "best_for": "멀티 플랫폼 리서치·정보 요약 에이전트를 실험적으로 구축하려는 개발자",
           "difficulty": "보통",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "agent-infrastructure",
             "ai-agent",
@@ -326,9 +310,9 @@
             "claude-code"
           ],
           "metrics": {
-            "stars": 123736,
-            "forks": 11266,
-            "open_issues": 266,
+            "stars": 124532,
+            "forks": 11324,
+            "open_issues": 271,
             "language": "Python",
             "pushed_at": "2026-12-24T13:38:02Z",
             "has_license": true
@@ -337,432 +321,6 @@
         {
           "id": 7,
           "run_id": 1,
-          "item_key": "1d85159df10a9974",
-          "title": "microsoft/autogen",
-          "url": "https://github.com/microsoft/autogen",
-          "source_group": "github",
-          "source_platform": "GitHub Topic (llm-agent)",
-          "category": "AI 에이전트",
-          "description": "A programming framework for agentic AI",
-          "initial_tech": 9.8,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "total_score": 8.82,
-          "tier": "A-Featured",
-          "rank_order": 7,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.8)·편의성(7.0)·완성도(9.8) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "agentic",
-            "agentic-agi",
-            "agents",
-            "ai",
-            "autogen",
-            "autogen-ecosystem"
-          ],
-          "metrics": {
-            "stars": 62035,
-            "forks": 9478,
-            "open_issues": 1168,
-            "language": "Python",
-            "pushed_at": "2026-11-12T10:19:36Z",
-            "has_license": true
-          }
-        },
-        {
-          "id": 8,
-          "run_id": 1,
-          "item_key": "1092c6bd99bd8ba9",
-          "title": "2noise/ChatTTS",
-          "url": "https://github.com/2noise/ChatTTS",
-          "source_group": "github",
-          "source_platform": "GitHub Topic (llm-agent)",
-          "category": "AI 에이전트",
-          "description": "A generative speech model for daily dialogue.",
-          "initial_tech": 9.8,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.6,
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.6,
-          "total_score": 8.76,
-          "tier": "A-Featured",
-          "rank_order": 8,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.8)·편의성(7.0)·완성도(9.6) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "agent",
-            "chat",
-            "chatgpt",
-            "chattts",
-            "chinese",
-            "chinese-language"
-          ],
-          "metrics": {
-            "stars": 40223,
-            "forks": 4258,
-            "open_issues": 62,
-            "language": "Python",
-            "pushed_at": "2026-04-10T16:33:48Z",
-            "has_license": true
-          }
-        },
-        {
-          "id": 9,
-          "run_id": 1,
-          "item_key": "933f071fe1fdba30",
-          "title": "HKUDS/Vibe-Trading",
-          "url": "https://github.com/HKUDS/Vibe-Trading",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Python)",
-          "category": "AI 에이전트",
-          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-          "initial_tech": 9.6,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.6,
-          "convenience_score": 7.0,
-          "completeness_score": 9.5,
-          "total_score": 8.66,
-          "tier": "A-Featured",
-          "rank_order": 9,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.6)·편의성(7.0)·완성도(9.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "python",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 43796,
-            "forks": 0,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 10,
-          "run_id": 1,
-          "item_key": "eaaea94dc125a918",
-          "title": "NVIDIA/garak",
-          "url": "https://github.com/NVIDIA/garak",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Python)",
-          "category": "AI 에이전트",
-          "description": "the LLM vulnerability scanner",
-          "initial_tech": 9.4,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.4,
-          "convenience_score": 7.0,
-          "completeness_score": 9.5,
-          "total_score": 8.59,
-          "tier": "A-Featured",
-          "rank_order": 10,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.4)·편의성(7.0)·완성도(9.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "python",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 13287,
-            "forks": 0,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 11,
-          "run_id": 1,
-          "item_key": "65bf70e02dacbae8",
-          "title": "Leonxlnx/cinetic",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Typescript)",
-          "category": "AI 에이전트",
-          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "initial_tech": 9.4,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.8,
-          "tech_score": 9.4,
-          "convenience_score": 7.0,
-          "completeness_score": 9.5,
-          "total_score": 8.59,
-          "tier": "A-Featured",
-          "rank_order": 11,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.4)·편의성(7.0)·완성도(9.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "typescript",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 13236,
-            "forks": 0,
-            "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 12,
-          "run_id": 1,
-          "item_key": "46def5ec69333c58",
-          "title": "kalil0321/reverse-api-engineer",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Python)",
-          "category": "AI 에이전트",
-          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-          "initial_tech": 9.3,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.7,
-          "tech_score": 9.3,
-          "convenience_score": 7.0,
-          "completeness_score": 9.4,
-          "total_score": 8.53,
-          "tier": "A-Featured",
-          "rank_order": 12,
-          "editor_summary": "[에디터 심사] AI 에이전트 영역에서 기술(9.3)·편의성(7.0)·완성도(9.4) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "python",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 11966,
-            "forks": 0,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 13,
-          "run_id": 1,
-          "item_key": "c32a6f32a92dc54f",
-          "title": "awslabs/aidlc-workflows",
-          "url": "https://github.com/awslabs/aidlc-workflows",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Typescript)",
-          "category": "워크플로우 자동화",
-          "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
-          "initial_tech": 9.2,
-          "initial_convenience": 7.0,
-          "initial_completeness": 9.6,
-          "tech_score": 9.2,
-          "convenience_score": 7.0,
-          "completeness_score": 9.3,
-          "total_score": 8.46,
-          "tier": "B-Watchlist",
-          "rank_order": 13,
-          "editor_summary": "[에디터 심사] 워크플로우 자동화 영역에서 기술(9.2)·편의성(7.0)·완성도(9.3) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "실제 코드·저장소를 직접 수정/배포할 수 있으며 커스터마이징 자유도가 높습니다.",
-          "editor_risks": "초기 환경 세팅(Docker/API 키/의존성)에 시간이 소요될 수 있습니다.",
-          "best_for": "Python/TypeScript로 직접 확장하거나 셀프호스팅 포탈을 구축하려는 빌더",
-          "difficulty": "보통",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "typescript",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 7471,
-            "forks": 0,
-            "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 14,
-          "run_id": 1,
-          "item_key": "da3220666e74d3ef",
-          "title": "Dify (RAG·멀티 에이전트 템플릿 플랫폼)",
-          "url": "https://github.com/langgenius/dify",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "category": "RAG·지식 포탈",
-          "description": "시각적 워크플로우로 RAG 기반 개인 지식 포탈·챗봇·에이전트를 빠르게 구축하고 템플릿을 바로 배포할 수 있는 오픈소스 플랫폼.",
-          "initial_tech": 8.7,
-          "initial_convenience": 8.2,
-          "initial_completeness": 8.5,
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "total_score": 8.46,
-          "tier": "S-Pick",
-          "rank_order": 14,
-          "editor_summary": "[에디터 심사] RAG·지식 포탈 영역에서 기술(8.7)·편의성(8.2)·완성도(8.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "dify",
-            "rag",
-            "workflow",
-            "multi-agent",
-            "low-code"
-          ],
-          "metrics": {
-            "stars": 163728
-          }
-        },
-        {
-          "id": 15,
-          "run_id": 1,
-          "item_key": "0ee82cf42bfc6572",
-          "title": "Langflow (드래그&드롭 AI 에이전트 빌더)",
-          "url": "https://github.com/langflow-ai/langflow",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "category": "RAG·지식 포탈",
-          "description": "파이썬 기반 시각적 에이전트·RAG 파이프라인 빌더. 설치 없이도 템플릿 구조를 한눈에 파악하고 API로 즉시 연결 가능.",
-          "initial_tech": 8.7,
-          "initial_convenience": 8.2,
-          "initial_completeness": 8.5,
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "total_score": 8.46,
-          "tier": "S-Pick",
-          "rank_order": 15,
-          "editor_summary": "[에디터 심사] RAG·지식 포탈 영역에서 기술(8.7)·편의성(8.2)·완성도(8.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "langflow",
-            "python",
-            "rag",
-            "visual-builder",
-            "agent"
-          ],
-          "metrics": {
-            "stars": 157511
-          }
-        },
-        {
-          "id": 16,
-          "run_id": 1,
-          "item_key": "fc00bdb0ac0463a9",
-          "title": "Coze Studio (노코드 AI 봇·워크플로우)",
-          "url": "https://github.com/coze-dev/coze-studio",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "category": "RAG·지식 포탈",
-          "description": "플러그인·지식베이스·멀티 에이전트 템플릿을 GUI로 조립해 업무 자동화 봇을 제작하는 스튜디오.",
-          "initial_tech": 8.7,
-          "initial_convenience": 8.2,
-          "initial_completeness": 8.5,
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "total_score": 8.46,
-          "tier": "B-Watchlist",
-          "rank_order": 16,
-          "editor_summary": "[에디터 심사] RAG·지식 포탈 영역에서 기술(8.7)·편의성(8.2)·완성도(8.5) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "coze",
-            "no-code",
-            "bot",
-            "workflow",
-            "template"
-          ],
-          "metrics": {
-            "stars": 21868
-          }
-        },
-        {
-          "id": 17,
-          "run_id": 1,
-          "item_key": "660c68e7b762386a",
-          "title": "Build Your First AI Agent",
-          "url": "https://n8n.io/workflows/6270/",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "category": "RAG·지식 포탈",
-          "description": "How it works\n\nThis template launches your very first AI Agent —an AI-powered chatbot that can do more than just talk— it can take action using tools.\n\nThink of an AI Agent as a smart assistant, and the tools are the apps on its phone. By connecting it to other nodes, you give your agent the ability ",
-          "initial_tech": 7.7,
-          "initial_convenience": 9.1,
-          "initial_completeness": 7.7,
-          "tech_score": 7.7,
-          "convenience_score": 9.3,
-          "completeness_score": 7.7,
-          "total_score": 8.26,
-          "tier": "B-Watchlist",
-          "rank_order": 17,
-          "editor_summary": "[에디터 심사] RAG·지식 포탈 영역에서 기술(7.7)·편의성(9.3)·완성도(7.7) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
-          "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "n8n",
-            "no-code",
-            "workflow",
-            "ai agent",
-            "simple memory",
-            "google gemini chat model"
-          ],
-          "metrics": {
-            "views": 99862,
-            "node_count": 3
-          }
-        },
-        {
-          "id": 18,
-          "run_id": 1,
           "item_key": "f9e93221df094279",
           "title": "Daily financial news summary with Ollama LLM - automated email report",
           "url": "https://n8n.io/workflows/5405/",
@@ -770,22 +328,22 @@
           "source_platform": "n8n Templates",
           "category": "정보 수집·요약",
           "description": "This workflow auto-fetches top financial headlines, cleans the content, and uses AI to summarize it into a short investor-friendly email.\n\nGood to know\n\nThe workflow runs daily and relies on stable webpage access; check the URL (e.g., https://www.ft.com/) for availability.  \nAI costs may apply depen",
-          "initial_tech": 7.5,
-          "initial_convenience": 8.9,
-          "initial_completeness": 8.0,
-          "tech_score": 7.5,
-          "convenience_score": 9.1,
-          "completeness_score": 8.0,
-          "total_score": 8.21,
-          "tier": "B-Watchlist",
-          "rank_order": 18,
-          "editor_summary": "[에디터 심사] 정보 수집·요약 영역에서 기술(7.5)·편의성(9.1)·완성도(8.0) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
+          "initial_tech": 7.8,
+          "initial_convenience": 8.8,
+          "initial_completeness": 8.5,
+          "tech_score": 8.0,
+          "convenience_score": 8.6,
+          "completeness_score": 8.4,
+          "total_score": 8.33,
+          "tier": "A-Featured",
+          "rank_order": 7,
+          "editor_summary": "로컬 LLM(Ollama)으로 API 비용을 아끼며 금융 뉴스 브리핑을 자동 발송하는 실전 n8n 템플릿입니다.",
+          "editor_strengths": "1만 3천 회 이상의 조회수로 수요가 검증됐고, 노드 5개 구성으로 가볍게 가져와 개인 정보 수집 워크플로우로 바로 변형할 수 있습니다.",
+          "editor_risks": "대상 금융 매체(FT 등)의 페이월·크롤링 차단 여부에 따라 동작이 불안정해질 수 있으며, 로컬 LLM 품질은 모델 체급에 크게 좌우됩니다.",
+          "best_for": "API 과금 없이 매일 아침 금융·시장 요약 메일을 받고 싶은 셀프호스팅 사용자",
           "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "n8n",
             "no-code",
@@ -800,46 +358,45 @@
           }
         },
         {
-          "id": 19,
+          "id": 8,
           "run_id": 1,
-          "item_key": "285fe04e7c9aa184",
-          "title": "🤖 Build an Interactive AI Agent with Chat Interface and Multiple Tools",
-          "url": "https://n8n.io/workflows/5819/",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "category": "RAG·지식 포탈",
-          "description": "How it works\n\nThis template is a complete, hands-on tutorial that lets you build and interact with your very first AI Agent.\n\nThink of an AI Agent as a standard AI chatbot with superpowers. The agent doesn't just talk; it can use tools to perform actions and find information in real-time. This workf",
-          "initial_tech": 7.2,
-          "initial_convenience": 8.8,
-          "initial_completeness": 7.7,
-          "tech_score": 7.2,
-          "convenience_score": 9.0,
-          "completeness_score": 7.7,
-          "total_score": 7.98,
-          "tier": "B-Watchlist",
-          "rank_order": 19,
-          "editor_summary": "[에디터 심사] RAG·지식 포탈 영역에서 기술(7.2)·편의성(9.0)·완성도(7.7) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
+          "item_key": "8cd0995ef5c1bec9",
+          "title": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Typescript)",
+          "category": "AI 에이전트",
+          "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "initial_tech": 9.0,
+          "initial_convenience": 8.4,
+          "initial_completeness": 8.6,
+          "tech_score": 9.1,
+          "convenience_score": 7.6,
+          "completeness_score": 8.2,
+          "total_score": 8.3,
+          "tier": "A-Featured",
+          "rank_order": 8,
+          "editor_summary": "컨테이너 없이 OS 레벨에서 AI 에이전트의 파일·네트워크 권한을 가두는 실용적 보안 계층입니다.",
+          "editor_strengths": "로컬에서 셸 명령을 실행하는 에이전트를 운영할 때 Docker의 무거움 없이 현실적인 최소 권한 격리를 적용할 수 있는 점이 돋보입니다.",
+          "editor_risks": "대시보드나 자동화 앱 자체가 아닌 보안 런타임 기반 도구이므로, OS별 호환성 검증과 CLI 연동 설정을 직접 다뤄야 합니다.",
+          "best_for": "로컬 코딩·업무 에이전트를 안전하게 실행하려는 개발자 및 인프라 담당자",
+          "difficulty": "어려움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
-            "n8n",
-            "no-code",
-            "workflow",
-            "ai agent",
-            "openai chat model",
-            "simple memory"
+            "typescript",
+            "trending-weekly"
           ],
           "metrics": {
-            "views": 5090,
-            "node_count": 6
+            "stars": 8609,
+            "forks": 0,
+            "language": "Typescript",
+            "pushed_at": "2026-12-26T15:22:21.142008+00:00",
+            "has_license": true
           }
         },
         {
-          "id": 20,
+          "id": 9,
           "run_id": 1,
           "item_key": "bdef3cbb871a7a80",
           "title": "Daily Business News Summary with OpenAI and Gmail from Multiple RSS Sources",
@@ -848,22 +405,22 @@
           "source_platform": "n8n Templates",
           "category": "정보 수집·요약",
           "description": "Pulls free business and economic headlines from multiple publicly available RSS feeds (e.g., Reuters, Wall Street Journal, Federal Reserve, St. Louis Fed, BNP Paribas, WTO).\n\nDe-duplicates stories, keeps only the last 24 hours, and limits to a manageable number.\n\nUses OpenAI to generate a concise ma",
-          "initial_tech": 6.8,
+          "initial_tech": 8.2,
           "initial_convenience": 8.5,
-          "initial_completeness": 6.9,
-          "tech_score": 6.8,
+          "initial_completeness": 8.7,
+          "tech_score": 8.1,
           "convenience_score": 8.7,
-          "completeness_score": 6.9,
-          "total_score": 7.49,
-          "tier": "B-Watchlist",
-          "rank_order": 20,
-          "editor_summary": "[에디터 심사] 정보 수집·요약 영역에서 기술(6.8)·편의성(8.7)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
+          "completeness_score": 8.3,
+          "total_score": 8.37,
+          "tier": "A-Featured",
+          "rank_order": 9,
+          "editor_summary": "공신력 있는 RSS 피드를 모아 중복 제거 후 24시간 내 경제 뉴스만 요약하는 군더더기 없는 템플릿입니다.",
+          "editor_strengths": "웹 스크래핑 대신 RSS 기반이라 안정성이 높고, 중복 제거와 기간 필터링이 반영되어 있어 개인·팀 데일리 브리핑으로 즉시 전환할 수 있습니다.",
+          "editor_risks": "템플릿 조회수 지표가 없어 커뮤니티 실사용 피드백이 부족하며, OpenAI API 비용 및 원하는 국내 피드 수동 추가가 필요합니다.",
+          "best_for": "안정적인 RSS 기반 경제·비즈니스 뉴스 자동 요약을 즉시 시작하려는 실무자",
           "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "n8n",
             "no-code",
@@ -878,81 +435,524 @@
           }
         },
         {
-          "id": 21,
+          "id": 10,
           "run_id": 1,
-          "item_key": "13310e9b184d49b8",
-          "title": "Generate AI-Powered Roadmaps for New Leads with GPT-5 and Email Automation",
-          "url": "https://n8n.io/workflows/9973/",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "category": "정보 수집·요약",
-          "description": "How it works  \nThis workflow automates the delivery of personalized, AI-generated reports or roadmaps for new leads.  \nWhen someone submits their information through a form, the workflow:  \nCaptures and stores the lead data.  \nUses an AI model to generate a customized report or roadmap.  \nFormats th",
-          "initial_tech": 6.8,
-          "initial_convenience": 8.5,
-          "initial_completeness": 6.9,
-          "tech_score": 6.8,
-          "convenience_score": 8.7,
-          "completeness_score": 6.9,
-          "total_score": 7.49,
-          "tier": "B-Watchlist",
-          "rank_order": 21,
-          "editor_summary": "[에디터 심사] 정보 수집·요약 영역에서 기술(6.8)·편의성(8.7)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
+          "item_key": "565b058749e91251",
+          "title": "surajverma/homehub",
+          "url": "https://github.com/surajverma/homehub",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (personal-dashboard)",
+          "category": "개인 대시보드·포탈",
+          "description": "A private, lightweight, no-login, self-hosted family utility for your home and it comes with no config PWA.",
+          "initial_tech": 7.5,
+          "initial_convenience": 9.0,
+          "initial_completeness": 7.8,
+          "tech_score": 7.7,
+          "convenience_score": 9.0,
+          "completeness_score": 8.1,
+          "total_score": 8.27,
+          "tier": "A-Featured",
+          "rank_order": 10,
+          "editor_summary": "설정과 로그인 없이 바로 띄워 쓰는 가벼운 가정·소규모 공간용 PWA 대시보드입니다.",
+          "editor_strengths": "복잡한 DB·인증 부담을 덜고 최근까지 꾸준히 유지보수되며 1,200개 이상의 스타를 확보해, 실사용에 가볍게 투입하기 좋습니다.",
+          "editor_risks": "무로그인 구조 특성상 외부 인터넷에 직접 노출하면 보안 사고 위험이 있으므로 반드시 내부망이나 VPN(Tailscale 등) 뒤에서 써야 합니다.",
+          "best_for": "가족이나 소규모 팀이 내부망에서 쓸 초경량 유틸리티 대시보드를 찾는 사용자",
           "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "family-dashboard",
+            "no-tracking",
+            "personal-dashboard",
+            "private",
+            "productivity",
+            "self-hosted"
+          ],
+          "metrics": {
+            "stars": 1266,
+            "forks": 82,
+            "open_issues": 2,
+            "language": "Python",
+            "pushed_at": "2026-12-26T14:43:50Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 11,
+          "run_id": 1,
+          "item_key": "fc00bdb0ac0463a9",
+          "title": "Coze Studio (노코드 AI 봇·워크플로우)",
+          "url": "https://github.com/coze-dev/coze-studio",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "category": "RAG·지식 포탈",
+          "description": "플러그인·지식베이스·멀티 에이전트 템플릿을 GUI로 조립해 업무 자동화 봇을 제작하는 스튜디오.",
+          "initial_tech": 8.9,
+          "initial_convenience": 9.2,
+          "initial_completeness": 9.0,
+          "tech_score": 8.5,
+          "convenience_score": 8.8,
+          "completeness_score": 8.4,
+          "total_score": 8.57,
+          "tier": "A-Featured",
+          "rank_order": 11,
+          "editor_summary": "플러그인·지식베이스·멀티 에이전트를 GUI로 조립해 업무용 봇을 만드는 시각적 스튜디오입니다.",
+          "editor_strengths": "비개발자도 이해하기 쉬운 봇 제작 UX와 지식베이스·플러그인 결합 구조가 직관적이어서 빠른 사내 도우미 프로토타이핑에 유리합니다.",
+          "editor_risks": "오픈소스 생태계 성숙도와 커뮤니티 규모는 Dify·n8n 대비 작으며, 장기 유지보수 및 국내 서비스 연동 플러그인 확보 여부를 점검해야 합니다.",
+          "best_for": "노코드 GUI 중심으로 반복적인 질의응답·업무 봇을 만들려는 운영·기획 팀",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "coze",
+            "no-code",
+            "bot",
+            "workflow",
+            "template"
+          ],
+          "metrics": {
+            "stars": 21869
+          }
+        },
+        {
+          "id": 12,
+          "run_id": 1,
+          "item_key": "1d85159df10a9974",
+          "title": "microsoft/autogen",
+          "url": "https://github.com/microsoft/autogen",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (llm-agent)",
+          "category": "AI 에이전트",
+          "description": "A programming framework for agentic AI",
+          "initial_tech": 9.3,
+          "initial_convenience": 8.6,
+          "initial_completeness": 9.1,
+          "tech_score": 9.0,
+          "convenience_score": 7.2,
+          "completeness_score": 8.4,
+          "total_score": 8.19,
+          "tier": "A-Featured",
+          "rank_order": 12,
+          "editor_summary": "멀티 에이전트 협업 워크플로우 설계의 교과서 역할을 하는 검증된 오픈소스 프레임워크입니다.",
+          "editor_strengths": "마이크로소프트 주도의 탄탄한 아키텍처와 방대한 레퍼런스를 갖춰, 복잡한 역할 분담형 자동화 파이프라인을 코드로 정밀 제어할 수 있습니다.",
+          "editor_risks": "즉시 쓸 수 있는 대시보드나 노코드 UI가 아니며, 버전 변화에 따른 학습 곡선과 오픈 이슈(1,100여 건) 관리 부담이 존재합니다.",
+          "best_for": "커스텀 멀티 에이전트 백엔드를 직접 설계·구현하려는 소프트웨어 엔지니어",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "agentic",
+            "agentic-agi",
+            "agents",
+            "ai",
+            "autogen",
+            "autogen-ecosystem"
+          ],
+          "metrics": {
+            "stars": 62038,
+            "forks": 9478,
+            "open_issues": 1168,
+            "language": "Python",
+            "pushed_at": "2026-11-12T10:19:36Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 13,
+          "run_id": 1,
+          "item_key": "28839498502abc9c",
+          "title": "AhmadHassan-BTed/CoDiver",
+          "url": "https://github.com/AhmadHassan-BTed/CoDiver",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
+          "category": "개인 대시보드·포탈",
+          "description": " An advanced, unified platform for code quality, architectural metrics, and Agile analytics. Features Python AST parsing, Java static analysis (code smells), and interactive project health dashboards built with Streamlit.",
+          "initial_tech": 8.7,
+          "initial_convenience": 8.8,
+          "initial_completeness": 8.9,
+          "tech_score": 8.4,
+          "convenience_score": 8.3,
+          "completeness_score": 8.4,
+          "total_score": 8.37,
+          "tier": "A-Featured",
+          "rank_order": 13,
+          "editor_summary": "코드 품질·아키텍처·애자일 지표를 Streamlit 한 화면에 모은 목적 분명한 개발자용 대시보드입니다.",
+          "editor_strengths": "Python AST 분석과 Java 정적 분석을 인터랙티브 지표로 묶어 4,500개 이상의 스타를 얻은 실전형 레퍼런스 대시보드입니다.",
+          "editor_risks": "일반 개인 생활·뉴스 포탈 용도와는 거리가 있으며, 지원 언어(Python·Java 중심) 외 프로젝트에서는 활용 범위가 제한됩니다.",
+          "best_for": "저장소 건강도와 기술 부채를 한눈에 추적하려는 개발 팀장 및 QA 담당자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "streamlit",
+            "python",
+            "dashboard",
+            "mini-app"
+          ],
+          "metrics": {
+            "stars": 4588
+          }
+        },
+        {
+          "id": 14,
+          "run_id": 1,
+          "item_key": "46def5ec69333c58",
+          "title": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Python)",
+          "category": "AI 에이전트",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "initial_tech": 9.1,
+          "initial_convenience": 8.5,
+          "initial_completeness": 8.8,
+          "tech_score": 8.8,
+          "convenience_score": 7.9,
+          "completeness_score": 8.0,
+          "total_score": 8.25,
+          "tier": "A-Featured",
+          "rank_order": 14,
+          "editor_summary": "공식 API가 없는 웹사이트를 타입 안전한 API 클라이언트로 바꿔주는 날카로운 자동화 보조 툴입니다.",
+          "editor_strengths": "Claude Code·Cursor 등 코딩 에이전트와 연계해 대시보드에 넣을 외부 데이터 수집 레이어를 빠르게 구축하는 데 실질적 도움이 됩니다.",
+          "editor_risks": "대상 사이트의 DOM·네트워크 구조 변경 및 이용약관·저작권 이슈를 상시 점검해야 하며, 초보자 단독 운영에는 부적합합니다.",
+          "best_for": "비공식 웹 데이터를 정형화해 개인 대시보드·자동화에 연결하려는 개발자",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "python",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 12363,
+            "forks": 0,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:22:19.653674+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 15,
+          "run_id": 1,
+          "item_key": "5a69a9f3e00ce051",
+          "title": "jrieke/best-of-streamlit",
+          "url": "https://github.com/jrieke/best-of-streamlit",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
+          "category": "개인 대시보드·포탈",
+          "description": "🏆 A ranked gallery of awesome streamlit apps built by the community",
+          "initial_tech": 8.5,
+          "initial_convenience": 9.6,
+          "initial_completeness": 9.0,
+          "tech_score": 7.6,
+          "convenience_score": 9.3,
+          "completeness_score": 8.6,
+          "total_score": 8.49,
+          "tier": "A-Featured",
+          "rank_order": 15,
+          "editor_summary": "바퀴를 재발명하지 않고 검증된 Streamlit 대시보드 예제를 고르게 해주는 알짜 큐레이션 갤러리입니다.",
+          "editor_strengths": "설치 부담 없이 커뮤니티 우수 앱 구조와 디자인 패턴을 빠르게 탐색해 내 대시보드 템플릿으로 바로 참고할 수 있습니다.",
+          "editor_risks": "자체 실행 앱이나 자동화 엔진이 아닌 링크 디렉터리이므로, 개별 수록 앱의 최신 호환성과 유지보수 상태는 직접 확인해야 합니다.",
+          "best_for": "새 대시보드를 만들기 전 검증된 UI·기능 레퍼런스를 찾고 싶은 기획자·개발자",
+          "difficulty": "쉬움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "streamlit",
+            "python",
+            "dashboard",
+            "mini-app"
+          ],
+          "metrics": {
+            "stars": 1421
+          }
+        },
+        {
+          "id": 16,
+          "run_id": 1,
+          "item_key": "e23e5a291dc6aa5a",
+          "title": "grregis/MuckScraper",
+          "url": "https://github.com/grregis/MuckScraper",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "category": "개인 대시보드·포탈",
+          "description": "Self-hosted news aggregator with LLM bias scoring and summarization.",
+          "initial_tech": 8.1,
+          "initial_convenience": 8.3,
+          "initial_completeness": 8.0,
+          "tech_score": 8.1,
+          "convenience_score": 8.0,
+          "completeness_score": 7.9,
+          "total_score": 8.0,
+          "tier": "A-Featured",
+          "rank_order": 16,
+          "editor_summary": "LLM 요약에 편향성 점수까지 결합해 정보 소비의 질을 높여주는 현역 셀프호스팅 뉴스 수집기입니다.",
+          "editor_strengths": "최근까지 활발히 업데이트되고 있으며 단순 요약을 넘어 다각적 시각 점검이라는 명확한 정보 포탈 문제의식을 구현했습니다.",
+          "editor_risks": "스타 177개 수준의 소규모 프로젝트이고, LLM 기반 편향성 점수는 프롬프트·모델 성향 자체가 또 다른 편향을 낳을 수 있어 맹신 금물입니다.",
+          "best_for": "시사·미디어 뉴스를 비판적 관점으로 요약해 보고 싶은 셀프호스팅 사용자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "docker",
+            "flask",
+            "llm",
+            "news-aggregator",
+            "ollama",
+            "political-bias"
+          ],
+          "metrics": {
+            "stars": 177,
+            "forks": 17,
+            "open_issues": 2,
+            "language": "Python",
+            "pushed_at": "2026-12-26T08:48:39Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 17,
+          "run_id": 1,
+          "item_key": "6a4ccdb20d9765a0",
+          "title": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (workflow-automation)",
+          "category": "개인 대시보드·포탈",
+          "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+          "initial_tech": 9.0,
+          "initial_convenience": 8.7,
+          "initial_completeness": 8.9,
+          "tech_score": 7.9,
+          "convenience_score": 7.4,
+          "completeness_score": 7.6,
+          "total_score": 7.63,
+          "tier": "B-Watchlist",
+          "rank_order": 17,
+          "editor_summary": "유명세는 여전히 압도적이지만, 실전 자동화 관점에서는 n8n·Dify 대비 무겁고 모호한 점이 남습니다.",
+          "editor_strengths": "지속적 업데이트와 대형 커뮤니티, 관리형·셀프호스팅 선택지를 모두 제공하는 점은 여전히 자산입니다.",
+          "editor_risks": "과거부터 이어진 높은 토큰 비용·불안정한 자율 실행 우려가 있으며, 정형 업무 자동화에서는 시각적 워크플로우 도구보다 제어 예측성이 떨어집니다.",
+          "best_for": "멀티 역할 AI 에이전트 팀 빌더의 최신 진화 방향을 지켜보려는 얼리어답터",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "agentic-ai",
+            "agentic-workflow",
+            "agents",
+            "ai",
+            "ai-agent-builder",
+            "ai-agents"
+          ],
+          "metrics": {
+            "stars": 188739,
+            "forks": 45747,
+            "open_issues": 763,
+            "language": "Python",
+            "pushed_at": "2026-12-26T11:53:25Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 18,
+          "run_id": 1,
+          "item_key": "660c68e7b762386a",
+          "title": "Build Your First AI Agent",
+          "url": "https://n8n.io/workflows/6270/",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "category": "RAG·지식 포탈",
+          "description": "How it works\n\nThis template launches your very first AI Agent —an AI-powered chatbot that can do more than just talk— it can take action using tools.\n\nThink of an AI Agent as a smart assistant, and the tools are the apps on its phone. By connecting it to other nodes, you give your agent the ability ",
+          "initial_tech": 7.5,
+          "initial_convenience": 9.5,
+          "initial_completeness": 8.5,
+          "tech_score": 7.0,
+          "convenience_score": 9.4,
+          "completeness_score": 8.0,
+          "total_score": 8.14,
+          "tier": "B-Watchlist",
+          "rank_order": 18,
+          "editor_summary": "조회수 10만에 가까운 대표 n8n 입문 튜토리얼이나, 실전 업무 투입용이라기엔 기능이 극히 단순합니다.",
+          "editor_strengths": "단 3개의 노드로 AI 에이전트가 도구를 호출하는 핵심 구조를 부담 없이 체험할 수 있어 온보딩 효과가 뛰어납니다.",
+          "editor_risks": "에러 처리·데이터 저장·인증·복합 분기가 없는 학습용 골격이므로, 그대로 운영 환경에 쓰기에는 완성도가 부족합니다.",
+          "best_for": "n8n에서 AI 에이전트 개념을 처음 손으로 익히려는 입문자",
+          "difficulty": "쉬움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "n8n",
             "no-code",
             "workflow",
-            "send email",
-            "telegram",
-            "ai agent"
+            "ai agent",
+            "simple memory",
+            "google gemini chat model"
           ],
           "metrics": {
-            "views": 0,
-            "node_count": 4
+            "views": 99862,
+            "node_count": 3
+          }
+        },
+        {
+          "id": 19,
+          "run_id": 1,
+          "item_key": "679704dff7f1d8ac",
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (ai-agent)",
+          "category": "AI 에이전트",
+          "description": "The agent that grows with you",
+          "initial_tech": 9.4,
+          "initial_convenience": 8.8,
+          "initial_completeness": 9.2,
+          "tech_score": 7.8,
+          "convenience_score": 6.4,
+          "completeness_score": 6.9,
+          "total_score": 7.04,
+          "tier": "B-Watchlist",
+          "rank_order": 19,
+          "editor_summary": "스타 27만 개의 화제성 프로젝트지만, 모호한 소개와 5만 9천 건의 오픈 이슈가 강한 경고 신호입니다.",
+          "editor_strengths": "커뮤니티 주목도와 기여 열기가 매우 높아 에이전트 생태계 트렌드와 실험적 기능을 빠르게 흡수하는 속도는 주목할 만합니다.",
+          "editor_risks": "구체적 활용 범위 검증이 부족하고 오픈 이슈 적체 규모가 비정상적으로 커서 안정적인 개인·업무 자동화 기반으로 당장 채택하기 어렵습니다.",
+          "best_for": "트렌드 모니터링 차원에서 이슈 정리와 안정화 추이를 지켜보려는 연구·개발자",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "ai",
+            "ai-agent",
+            "ai-agents",
+            "anthropic",
+            "chatgpt",
+            "claude"
+          ],
+          "metrics": {
+            "stars": 276380,
+            "forks": 63458,
+            "open_issues": 59159,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:20:37Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 20,
+          "run_id": 1,
+          "item_key": "285fe04e7c9aa184",
+          "title": "🤖 Build an Interactive AI Agent with Chat Interface and Multiple Tools",
+          "url": "https://n8n.io/workflows/5819/",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "category": "RAG·지식 포탈",
+          "description": "How it works\n\nThis template is a complete, hands-on tutorial that lets you build and interact with your very first AI Agent.\n\nThink of an AI Agent as a standard AI chatbot with superpowers. The agent doesn't just talk; it can use tools to perform actions and find information in real-time. This workf",
+          "initial_tech": 8.0,
+          "initial_convenience": 9.0,
+          "initial_completeness": 8.8,
+          "tech_score": 7.5,
+          "convenience_score": 8.7,
+          "completeness_score": 8.1,
+          "total_score": 8.1,
+          "tier": "B-Watchlist",
+          "rank_order": 20,
+          "editor_summary": "채팅 UI에 다중 도구를 붙인 무난한 n8n 실습 템플릿으로, 입문용과 실무용 사이의 교두보 역할입니다.",
+          "editor_strengths": "노드 6개 수준으로 과하지 않으면서 27번 입문 템플릿보다 실용적인 도구 연동 감각을 익히기에 적합합니다.",
+          "editor_risks": "다른 기본 에이전트 템플릿과 성격이 중복되며, 실전 배포 시에는 대화 메모리 관리·프롬프트 가드레일·접근 제어를 직접 보강해야 합니다.",
+          "best_for": "단순 챗봇을 넘어 실시간 도구 호출 에이전트를 연습하려는 n8n 사용자",
+          "difficulty": "쉬움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "n8n",
+            "no-code",
+            "workflow",
+            "ai agent",
+            "openai chat model",
+            "simple memory"
+          ],
+          "metrics": {
+            "views": 5090,
+            "node_count": 6
+          }
+        },
+        {
+          "id": 21,
+          "run_id": 1,
+          "item_key": "8460c2f4d7bc32d2",
+          "title": "finaldie/auto-news",
+          "url": "https://github.com/finaldie/auto-news",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "category": "정보 수집·요약",
+          "description": "A personal news aggregator to pull information from multi-sources + LLM (ChatGPT/Gemini/Ollama via LangChain) to help us reading efficiently with less noises, the sources including: Tweets, RSS, YouTube, Web Articles, Reddit, and personal Journal notes.",
+          "initial_tech": 8.3,
+          "initial_convenience": 8.5,
+          "initial_completeness": 8.4,
+          "tech_score": 7.6,
+          "convenience_score": 7.9,
+          "completeness_score": 7.5,
+          "total_score": 7.67,
+          "tier": "B-Watchlist",
+          "rank_order": 21,
+          "editor_summary": "트위터·RSS·유튜브·개인 노트를 묶는 기획은 탁월하나, 2025년 중반 이후 멈춘 유지보수가 아쉽습니다.",
+          "editor_strengths": "개인 정보 포탈의 이상적인 멀티 소스 수집·LLM 노이즈 필터링 구조를 LangChain 기반으로 깔끔하게 보여줍니다.",
+          "editor_risks": "마지막 푸시가 2025년 7월로 외부 API·LangChain 버전 변경에 따른 깨짐 가능성이 높아 그대로 설치하기에는 리스크가 있습니다.",
+          "best_for": "개인 멀티 소스 뉴스 애그리게이터 아키텍처를 참고·포크하려는 개발자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "ai",
+            "productivity"
+          ],
+          "metrics": {
+            "stars": 915,
+            "forks": 109,
+            "open_issues": 4,
+            "language": "Python",
+            "pushed_at": "2025-07-19T06:31:38Z",
+            "has_license": true
           }
         },
         {
           "id": 22,
           "run_id": 1,
-          "item_key": "2691252c28103563",
-          "title": "Create Personalized Diet Plans from Health Reports with Ollama AI and Email Automation",
-          "url": "https://n8n.io/workflows/7181/",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "category": "정보 수집·요약",
-          "description": "This n8n workflow transforms uploaded health details or lab reports received via email into a customized diet plan using AI analysis, then sends the plan back to the user via email, optimizing nutrition based on individual health data.\n\nWhy Use It\n\nThis workflow automates the creation of personalize",
-          "initial_tech": 6.8,
-          "initial_convenience": 8.5,
-          "initial_completeness": 6.9,
-          "tech_score": 6.8,
-          "convenience_score": 8.7,
-          "completeness_score": 6.9,
+          "item_key": "529b965fa2ab6575",
+          "title": "JoachimVN/Personal-Dashboard",
+          "url": "https://github.com/JoachimVN/Personal-Dashboard",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "category": "개인 대시보드·포탈",
+          "description": "Self-hosted personal dashboard with weather, calendar, email, GitHub, AI usage, health, and Spotify on one glanceable page, reachable from your phone over Tailscale.",
+          "initial_tech": 8.0,
+          "initial_convenience": 8.6,
+          "initial_completeness": 8.2,
+          "tech_score": 7.4,
+          "convenience_score": 8.0,
+          "completeness_score": 7.0,
           "total_score": 7.49,
           "tier": "B-Watchlist",
           "rank_order": 22,
-          "editor_summary": "[에디터 심사] 정보 수집·요약 영역에서 기술(6.8)·편의성(8.7)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "쉬움",
+          "editor_summary": "날씨·메일·GitHub·AI 사용량·건강·스포티파이를 한 화면에 담은 취지 만점의 개인 대시보드입니다.",
+          "editor_strengths": "Tailscale 기반 모바일 접근까지 고려한 설계가 '개인 대시보드·포탈'이라는 본 큐레이션 목적에 정확히 부합합니다.",
+          "editor_risks": "스타 2개의 극초기 개인 프로젝트라 외부 검증·문서화·장기 유지보수 보장이 전혀 없으므로 참고용 수준으로 접근해야 합니다.",
+          "best_for": "Tailscale 연동 개인 올인원 대시보드 구성 아이디어를 얻고 싶은 셀프호스터",
+          "difficulty": "보통",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
-            "n8n",
-            "no-code",
-            "workflow",
-            "send email",
-            "basic llm chain",
-            "ollama model"
+            "api",
+            "dashboard",
+            "react",
+            "self-hosted",
+            "typescript"
           ],
           "metrics": {
-            "views": 0,
-            "node_count": 3
+            "stars": 2,
+            "forks": 0,
+            "open_issues": 0,
+            "language": "TypeScript",
+            "pushed_at": "2026-12-17T12:20:36Z",
+            "has_license": true
           }
         },
         {
@@ -965,22 +965,22 @@
           "source_platform": "Hugging Face Spaces",
           "category": "개인 대시보드·포탈",
           "description": "Hugging Face Spaces 라이브 웹앱 (streamlit 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "initial_tech": 7.5,
-          "initial_convenience": 7.7,
-          "initial_completeness": 7.0,
-          "tech_score": 7.5,
-          "convenience_score": 7.7,
-          "completeness_score": 7.0,
-          "total_score": 7.42,
+          "initial_tech": 8.5,
+          "initial_convenience": 9.2,
+          "initial_completeness": 8.8,
+          "tech_score": 7.8,
+          "convenience_score": 8.6,
+          "completeness_score": 7.6,
+          "total_score": 8.02,
           "tier": "B-Watchlist",
           "rank_order": 23,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(7.5)·편의성(7.7)·완성도(7.0) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "보통",
+          "editor_summary": "Plotly WebGL 계층형 시각화를 브라우저에서 바로 확인해 대시보드 차트 아이디어를 얻기 좋은 데모입니다.",
+          "editor_strengths": "설치 없이 Streamlit 기반 선버스트·트리맵 인터랙션을 즉시 테스트하고 코드를 참고할 수 있습니다.",
+          "editor_risks": "좋아요 8개의 단순 시각화 샘플 수준이라 데이터 수집·자동화·인증 같은 포탈 핵심 기능은 별도로 직접 붙여야 합니다.",
+          "best_for": "대용량 계층형 데이터를 대시보드에 예쁘게 시각화하려는 데이터 분석가",
+          "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "huggingface",
             "space",
@@ -995,42 +995,282 @@
         {
           "id": 24,
           "run_id": 1,
-          "item_key": "f43b6f106b6449cc",
-          "title": "Renesas/AI-Dashboard",
-          "url": "https://huggingface.co/spaces/Renesas/AI-Dashboard",
-          "source_group": "template",
-          "source_platform": "Hugging Face Spaces",
-          "category": "개인 대시보드·포탈",
-          "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "initial_tech": 7.5,
-          "initial_convenience": 7.6,
-          "initial_completeness": 6.9,
-          "tech_score": 7.5,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "total_score": 7.36,
+          "item_key": "eaaea94dc125a918",
+          "title": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Python)",
+          "category": "AI 에이전트",
+          "description": "the LLM vulnerability scanner",
+          "initial_tech": 9.3,
+          "initial_convenience": 8.7,
+          "initial_completeness": 9.0,
+          "tech_score": 9.1,
+          "convenience_score": 7.2,
+          "completeness_score": 8.5,
+          "total_score": 8.25,
           "tier": "B-Watchlist",
           "rank_order": 24,
-          "editor_summary": "[에디터 심사] 개인 대시보드·포탈 영역에서 기술(7.5)·편의성(7.6)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "보통",
+          "editor_summary": "LLM 취약점 점검 분야의 강자지만, 일상적 개인 대시보드·업무 자동화 목적과는 결이 다릅니다.",
+          "editor_strengths": "NVIDIA 주도의 탄탄한 보안 테스트 커버리지와 활발한 업데이트로 프롬프트 인젝션·탈옥 점검에 높은 신뢰도를 제공합니다.",
+          "editor_risks": "전문 보안 레드티밍 도구로 진입 장벽이 있고, 일반 개인 포탈 운영자에게는 과도한 스펙이 될 가능성이 높습니다.",
+          "best_for": "사내·상용 LLM 서비스 배포 전 보안 취약점을 검증하려는 AI 보안·MLOps 팀",
+          "difficulty": "어려움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
-            "huggingface",
-            "space",
-            "static",
-            "live-demo"
+            "python",
+            "trending-weekly"
           ],
           "metrics": {
-            "likes": 7,
-            "sdk": "static"
+            "stars": 13312,
+            "forks": 0,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:22:19.653830+00:00",
+            "has_license": true
           }
         },
         {
           "id": 25,
+          "run_id": 1,
+          "item_key": "13310e9b184d49b8",
+          "title": "Generate AI-Powered Roadmaps for New Leads with GPT-5 and Email Automation",
+          "url": "https://n8n.io/workflows/9973/",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "category": "정보 수집·요약",
+          "description": "How it works  \nThis workflow automates the delivery of personalized, AI-generated reports or roadmaps for new leads.  \nWhen someone submits their information through a form, the workflow:  \nCaptures and stores the lead data.  \nUses an AI model to generate a customized report or roadmap.  \nFormats th",
+          "initial_tech": 8.3,
+          "initial_convenience": 8.6,
+          "initial_completeness": 8.4,
+          "tech_score": 7.2,
+          "convenience_score": 8.1,
+          "completeness_score": 7.3,
+          "total_score": 7.54,
+          "tier": "B-Watchlist",
+          "rank_order": 25,
+          "editor_summary": "폼 입력부터 맞춤형 리포트 발송까지 실무형 흐름을 갖추었으나, 'GPT-5' 마케팅 문구 대비 검증이 부족합니다.",
+          "editor_strengths": "리드 데이터 저장·AI 생성·이메일 발송으로 이어지는 소규모 영업 자동화 골격은 충분히 응용 가치가 있습니다.",
+          "editor_risks": "조회수 0건으로 커뮤니티 검증이 전혀 없고, AI가 생성한 영업 로드맵의 할루시네이션이 고객 신뢰를 해칠 수 있어 검수 단계가 필수입니다.",
+          "best_for": "고객 문의 후 초안 리포트 자동 발송 파이프라인을 실험하려는 1인 기업·마케터",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "n8n",
+            "no-code",
+            "workflow",
+            "send email",
+            "telegram",
+            "ai agent"
+          ],
+          "metrics": {
+            "views": 0,
+            "node_count": 4
+          }
+        },
+        {
+          "id": 26,
+          "run_id": 1,
+          "item_key": "12c7aef6e38df850",
+          "title": "knrdl/hubleys-dashboard",
+          "url": "https://github.com/knrdl/hubleys-dashboard",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (personal-dashboard)",
+          "category": "개인 대시보드·포탈",
+          "description": "Hubleys Brave New Dashboard",
+          "initial_tech": 7.8,
+          "initial_convenience": 8.1,
+          "initial_completeness": 7.5,
+          "tech_score": 7.3,
+          "convenience_score": 7.5,
+          "completeness_score": 7.0,
+          "total_score": 7.28,
+          "tier": "B-Watchlist",
+          "rank_order": 26,
+          "editor_summary": "SvelteKit과 Tailwind 기반의 깔끔한 개인 대시보드 후보지만, 설명 부족으로 도입 전 확인이 필요합니다.",
+          "editor_strengths": "모던 웹 스택으로 작성되고 최근까지 커밋이 이어지고 있어 가볍고 빠른 개인 포탈 UI 참고 자료로 괜찮습니다.",
+          "editor_risks": "저장소 설명이 극히 빈약하고 오픈 이슈(14건)와 소규모 커뮤니티를 고려할 때 문서화·확장성이 불투명합니다.",
+          "best_for": "SvelteKit 기반 개인 대시보드 프론트엔드 레퍼런스를 찾는 개발자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "authelia",
+            "dashboard-application",
+            "personal-dashboard",
+            "sveltekit",
+            "tailwindcss"
+          ],
+          "metrics": {
+            "stars": 126,
+            "forks": 10,
+            "open_issues": 14,
+            "language": "TypeScript",
+            "pushed_at": "2026-12-22T10:15:33Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 27,
+          "run_id": 1,
+          "item_key": "2691252c28103563",
+          "title": "Create Personalized Diet Plans from Health Reports with Ollama AI and Email Automation",
+          "url": "https://n8n.io/workflows/7181/",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "category": "정보 수집·요약",
+          "description": "This n8n workflow transforms uploaded health details or lab reports received via email into a customized diet plan using AI analysis, then sends the plan back to the user via email, optimizing nutrition based on individual health data.\n\nWhy Use It\n\nThis workflow automates the creation of personalize",
+          "initial_tech": 8.0,
+          "initial_convenience": 8.5,
+          "initial_completeness": 8.3,
+          "tech_score": 7.4,
+          "convenience_score": 7.9,
+          "completeness_score": 7.2,
+          "total_score": 7.52,
+          "tier": "B-Watchlist",
+          "rank_order": 27,
+          "editor_summary": "로컬 LLM을 활용해 민감한 건강 정보를 외부에 보내지 않고 다루려는 발상이 흥미로운 템플릿입니다.",
+          "editor_strengths": "Ollama 로컬 처리와 이메일 연동으로 개인화된 문서 분석·회신 자동화 패턴을 쉽게 엿볼 수 있습니다.",
+          "editor_risks": "검증되지 않은(조회수 0) 템플릿이며, 의료·영양 판단을 LLM에 맡길 때의 오진·부적절한 식단 추천 리스크와 개인정보 보관 보안을 각별히 주의해야 합니다.",
+          "best_for": "로컬 LLM 기반 개인 문서 분석·이메일 회신 아이디어를 응용하려는 사용자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "n8n",
+            "no-code",
+            "workflow",
+            "send email",
+            "basic llm chain",
+            "ollama model"
+          ],
+          "metrics": {
+            "views": 0,
+            "node_count": 3
+          }
+        },
+        {
+          "id": 28,
+          "run_id": 1,
+          "item_key": "1092c6bd99bd8ba9",
+          "title": "2noise/ChatTTS",
+          "url": "https://github.com/2noise/ChatTTS",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (llm-agent)",
+          "category": "AI 에이전트",
+          "description": "A generative speech model for daily dialogue.",
+          "initial_tech": 8.7,
+          "initial_convenience": 8.5,
+          "initial_completeness": 8.8,
+          "tech_score": 8.4,
+          "convenience_score": 7.4,
+          "completeness_score": 7.8,
+          "total_score": 7.87,
+          "tier": "B-Watchlist",
+          "rank_order": 28,
+          "editor_summary": "자연스러운 대화형 음성 합성에 강점이 있으나, 단독 대시보드·자동화 도구라기엔 부품 성격이 강합니다.",
+          "editor_strengths": "일상 대화 톤의 자연스러운 TTS 품질과 4만 개 이상의 스타로 검증된 오픈소스 음성 모델 생태계를 갖췄습니다.",
+          "editor_risks": "마지막 업데이트가 2026년 4월로 다소 정체됐고, GPU 요구사항과 한국어 발화 품질·상업적 라이선스 제약을 별도 점검해야 합니다.",
+          "best_for": "아침 뉴스 브리핑을 음성으로 변환하는 등 포탈에 TTS 기능을 붙이려는 개발자",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "agent",
+            "chat",
+            "chatgpt",
+            "chattts",
+            "chinese",
+            "chinese-language"
+          ],
+          "metrics": {
+            "stars": 40227,
+            "forks": 4257,
+            "open_issues": 62,
+            "language": "Python",
+            "pushed_at": "2026-04-10T16:33:48Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 29,
+          "run_id": 1,
+          "item_key": "933f071fe1fdba30",
+          "title": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Python)",
+          "category": "AI 에이전트",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "initial_tech": 8.9,
+          "initial_convenience": 8.2,
+          "initial_completeness": 8.5,
+          "tech_score": 7.1,
+          "convenience_score": 6.2,
+          "completeness_score": 6.1,
+          "total_score": 6.48,
+          "tier": "Hold",
+          "rank_order": 29,
+          "editor_summary": "'Vibe-Trading'이라는 자극적 트렌딩 문구에 비해 실질 검증 정보와 안전장치 설명이 빈약합니다.",
+          "editor_strengths": "트렌딩 급상승과 높은 스타 수로 개인 투자 자동화 분야의 최신 접근법을 훑어보는 참고 가치 정도는 있습니다.",
+          "editor_risks": "구체적 백테스트·리스크 관리 설명이 부재하며, LLM 에이전트에 실제 자금을 맡길 경우 치명적 금전 손실로 직결될 수 있는 고위험 영역입니다.",
+          "best_for": "실계좌 연동 없이 모의 연구 목적으로 트렌드만 살펴볼 투자 개발자",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "python",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 43861,
+            "forks": 0,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:22:19.653939+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 30,
+          "run_id": 1,
+          "item_key": "65bf70e02dacbae8",
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Typescript)",
+          "category": "AI 에이전트",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "initial_tech": 8.8,
+          "initial_convenience": 8.0,
+          "initial_completeness": 8.3,
+          "tech_score": 7.9,
+          "convenience_score": 6.6,
+          "completeness_score": 6.7,
+          "total_score": 7.08,
+          "tier": "Hold",
+          "rank_order": 30,
+          "editor_summary": "코드 기반 모션 필름 제작이라는 흥미로운 틈새 도구지만, 개인 포탈·업무 자동화 핵심 목적과는 무관합니다.",
+          "editor_strengths": "코딩 에이전트를 영상·모션 디자인 연출에 활용하는 신선한 시도와 최근 활발한 트렌딩 화제성이 돋보입니다.",
+          "editor_risks": "일상 정보 수집·대시보드·반복 업무 자동화에 쓸 수 없는 특수 콘텐츠 제작 툴이라 현 큐레이션 라인업에서는 우선순위가 크게 떨어집니다.",
+          "best_for": "제품 런칭 티저나 코드 기반 모션 그래픽을 자동 생성하려는 마케팅·개발 팀",
+          "difficulty": "어려움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "typescript",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 13461,
+            "forks": 0,
+            "language": "Typescript",
+            "pushed_at": "2026-12-26T15:22:21.141767+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 31,
           "run_id": 1,
           "item_key": "770c72d65cf55174",
           "title": "Rishabh2095/AgentWorkflowJobApplications",
@@ -1039,22 +1279,22 @@
           "source_platform": "Hugging Face Spaces",
           "category": "워크플로우 자동화",
           "description": "Hugging Face Spaces 라이브 웹앱 (docker 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "initial_tech": 7.4,
-          "initial_convenience": 7.6,
-          "initial_completeness": 6.9,
-          "tech_score": 7.4,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "total_score": 7.32,
-          "tier": "B-Watchlist",
-          "rank_order": 25,
-          "editor_summary": "[에디터 심사] 워크플로우 자동화 영역에서 기술(7.4)·편의성(7.6)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
+          "initial_tech": 8.6,
+          "initial_convenience": 8.0,
+          "initial_completeness": 8.2,
+          "tech_score": 6.5,
+          "convenience_score": 6.8,
+          "completeness_score": 6.0,
+          "total_score": 6.45,
+          "tier": "Hold",
+          "rank_order": 31,
+          "editor_summary": "구직 자동화 Docker 스페이스지만 커뮤니티 반응과 구체적 실사용 검증이 현저히 부족합니다.",
+          "editor_strengths": "Hugging Face Spaces 환경에서 컨테이너 기반 에이전트 구성을 바로 열어볼 수 있다는 점 정도가 장점입니다.",
+          "editor_risks": "좋아요 1개에 기능 설명이 전무하며, 무분별한 구직 자동 지원은 채용 플랫폼 제재나 잘못된 개인정보·이력서 발송 사고를 부를 수 있습니다.",
+          "best_for": "Docker 기반 HF Spaces 배포 구조만 가볍게 확인하려는 학습자",
           "difficulty": "보통",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "huggingface",
             "space",
@@ -1067,7 +1307,7 @@
           }
         },
         {
-          "id": 26,
+          "id": 32,
           "run_id": 1,
           "item_key": "3098b32bccbc4553",
           "title": "designfailure/insurtech-agent-fleet-agentic-workflow-orchestrator",
@@ -1076,22 +1316,22 @@
           "source_platform": "Hugging Face Spaces",
           "category": "워크플로우 자동화",
           "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "initial_tech": 7.4,
-          "initial_convenience": 7.6,
-          "initial_completeness": 6.9,
-          "tech_score": 7.4,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "total_score": 7.32,
-          "tier": "B-Watchlist",
-          "rank_order": 26,
-          "editor_summary": "[에디터 심사] 워크플로우 자동화 영역에서 기술(7.4)·편의성(7.6)·완성도(6.9) 균형이 우수해 큐레이션에 반영했습니다.",
-          "editor_strengths": "설치 부담 없이 노드/UI 구조를 바로 파악하고 빠르게 업무에 적용할 수 있습니다.",
-          "editor_risks": "외부 SaaS·플랫폼 종속성이나 고급 커스터마이징 한계가 존재합니다.",
-          "best_for": "노코드/로우코드로 빠르게 자동화 파이프라인을 검증하려는 실무자",
-          "difficulty": "보통",
+          "initial_tech": 8.8,
+          "initial_convenience": 8.5,
+          "initial_completeness": 8.3,
+          "tech_score": 6.4,
+          "convenience_score": 7.0,
+          "completeness_score": 5.9,
+          "total_score": 6.46,
+          "tier": "Hold",
+          "rank_order": 32,
+          "editor_summary": "인슈어테크 멀티 에이전트 제목은 거창하나, 실상은 정적(static) 웹앱으로 실질 오케스트레이션 검증이 어렵습니다.",
+          "editor_strengths": "브라우저에서 별도 설치 없이 보험 도메인 멀티 에이전트 UI 컨셉을 빠르게 훑어볼 수 있습니다.",
+          "editor_risks": "좋아요 1개 수준의 정적 프로토타입이라 실제 백엔드 워크플로우 실행·재사용이 불가능하며 도메인 역시 지나치게 협소합니다.",
+          "best_for": "보험 업계 에이전트 UI 시안 컨셉만 참고하려는 도메인 기획자",
+          "difficulty": "쉬움",
           "is_bookmarked": false,
-          "created_at": "2026-12-26T17:57:05",
+          "created_at": "2026-12-26T15:24:48",
           "tags": [
             "huggingface",
             "space",
@@ -1102,6 +1342,84 @@
             "likes": 1,
             "sdk": "static"
           }
+        },
+        {
+          "id": 33,
+          "run_id": 1,
+          "item_key": "f43b6f106b6449cc",
+          "title": "Renesas/AI-Dashboard",
+          "url": "https://huggingface.co/spaces/Renesas/AI-Dashboard",
+          "source_group": "template",
+          "source_platform": "Hugging Face Spaces",
+          "category": "개인 대시보드·포탈",
+          "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
+          "initial_tech": 7.0,
+          "initial_convenience": 9.0,
+          "initial_completeness": 7.5,
+          "tech_score": 5.8,
+          "convenience_score": 7.8,
+          "completeness_score": 6.2,
+          "total_score": 6.62,
+          "tier": "Hold",
+          "rank_order": 33,
+          "editor_summary": "특정 반도체 벤더의 정적 데모 대시보드 성격이 강해 범용 개인 포탈이나 자동화 도구로 재활용하기 어렵습니다.",
+          "editor_strengths": "정적 웹앱이라 로딩 부담 없이 즉시 열람할 수 있고 레이아웃 구성을 가볍게 엿볼 수 있습니다.",
+          "editor_risks": "실시간 데이터 연동·백엔드 확장성·범용 커스터마이징에 대한 정보가 부족하며, 에디터 관점에서 실전 도입 가치가 낮습니다.",
+          "best_for": "특정 벤더 데모 UI를 단순 참고하려는 방문자",
+          "difficulty": "쉬움",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "huggingface",
+            "space",
+            "static",
+            "live-demo"
+          ],
+          "metrics": {
+            "likes": 7,
+            "sdk": "static"
+          }
+        },
+        {
+          "id": 34,
+          "run_id": 1,
+          "item_key": "7ee03312b8260649",
+          "title": "ANABHAY-VENTURES/news-dash",
+          "url": "https://github.com/ANABHAY-VENTURES/news-dash",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "category": "개인 대시보드·포탈",
+          "description": "A full-stack news application built with the MERN stack (MongoDB, Express, React, Node.js). Features real-time news fetching from the GNews API, AI-powered article summarization via Google's Gemini, and secure user authentication with JWT. Users can browse, search, and save AI-generated summaries to their personal dashboard.",
+          "initial_tech": 7.0,
+          "initial_convenience": 7.5,
+          "initial_completeness": 7.2,
+          "tech_score": 6.0,
+          "convenience_score": 6.5,
+          "completeness_score": 5.5,
+          "total_score": 6.03,
+          "tier": "Hold",
+          "rank_order": 34,
+          "editor_summary": "MERN+Gemini 뉴스 요약이라는 흔한 학습용 조합에 스타 3개·오픈 이슈 18개로 성숙도가 크게 떨어집니다.",
+          "editor_strengths": "GNews·Gemini 요약·JWT 인증을 한 번에 엮은 풀스택 구현 연습 코드로서는 참고할 여지가 있습니다.",
+          "editor_risks": "설명마저 잘려 있을 만큼 관리 완성도가 낮고, 상용·실전용 뉴스 포탈은 상위 등급의 n8n RSS 템플릿이나 MuckScraper가 훨씬 우수합니다.",
+          "best_for": "MERN 스택과 Gemini API 연동을 공부하려는 웹 개발 입문자",
+          "difficulty": "보통",
+          "is_bookmarked": false,
+          "created_at": "2026-12-26T15:24:48",
+          "tags": [
+            "javascript",
+            "news",
+            "newsapi",
+            "newsapi-org"
+          ],
+          "metrics": {
+            "stars": 3,
+            "forks": 0,
+            "open_issues": 18,
+            "language": "JavaScript",
+            "pushed_at": "2026-12-26T02:08:23Z",
+            "has_license": true
+          }
         }
       ],
       "raw_candidates": [
@@ -1111,30 +1429,30 @@
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
           "source_platform": "GitHub Topic (workflow-automation)",
-          "title": "Significant-Gravitas/AutoGPT",
-          "url": "https://github.com/Significant-Gravitas/AutoGPT",
-          "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+          "title": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
           "category": "개인 대시보드·포탈",
-          "tech_score": 9.8,
-          "convenience_score": 8.4,
-          "completeness_score": 9.8,
-          "overall_score": 9.33,
-          "agent_comment": "Stars 188,730개 기반 검증된 오픈소스. Docker/UI·편의성 요소 강점.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 9.6,
+          "convenience_score": 9.4,
+          "completeness_score": 9.5,
+          "overall_score": 9.5,
+          "agent_comment": "네이티브 AI 기능과 시각적 워크플로우를 결합한 최고의 자동화 플랫폼입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
-            "agentic-ai",
-            "agentic-workflow",
-            "agents",
             "ai",
-            "ai-agent-builder",
-            "ai-agents"
+            "apis",
+            "automation",
+            "cli",
+            "data-flow",
+            "development"
           ],
           "metrics": {
-            "stars": 188730,
-            "forks": 45753,
-            "open_issues": 766,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:55:18Z",
+            "stars": 215619,
+            "forks": 62003,
+            "open_issues": 1178,
+            "language": "TypeScript",
+            "pushed_at": "2026-12-26T15:02:56Z",
             "has_license": true
           }
         },
@@ -1148,89 +1466,79 @@
           "url": "https://github.com/immich-app/immich",
           "description": "High performance self-hosted photo and video management solution.",
           "category": "개인 대시보드·포탈",
-          "tech_score": 9.7,
-          "convenience_score": 8.4,
-          "completeness_score": 9.8,
-          "overall_score": 9.3,
-          "agent_comment": "Stars 124,170개 기반 검증된 오픈소스. Docker/UI·편의성 요소 강점.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 9.5,
+          "convenience_score": 9.2,
+          "completeness_score": 9.6,
+          "overall_score": 9.43,
+          "agent_comment": "셀프 호스팅 사진 및 비디오 관리 솔루션으로 압도적인 완성도와 인기를 자랑합니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "typescript",
             "trending-weekly"
           ],
           "metrics": {
-            "stars": 124170,
+            "stars": 124217,
             "forks": 0,
             "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
+            "pushed_at": "2026-12-26T15:22:21.141905+00:00",
             "has_license": true
+          }
+        },
+        {
+          "id": 19,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "title": "Dify (RAG·멀티 에이전트 템플릿 플랫폼)",
+          "url": "https://github.com/langgenius/dify",
+          "description": "시각적 워크플로우로 RAG 기반 개인 지식 포탈·챗봇·에이전트를 빠르게 구축하고 템플릿을 바로 배포할 수 있는 오픈소스 플랫폼.",
+          "category": "RAG·지식 포탈",
+          "tech_score": 9.3,
+          "convenience_score": 9.5,
+          "completeness_score": 9.4,
+          "overall_score": 9.4,
+          "agent_comment": "RAG 및 멀티 에이전트 구축을 위한 최고의 시각적 로코드 오픈소스 플랫폼입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "dify",
+            "rag",
+            "workflow",
+            "multi-agent",
+            "low-code"
+          ],
+          "metrics": {
+            "stars": 163744
+          }
+        },
+        {
+          "id": 20,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
+          "title": "streamlit/streamlit",
+          "url": "https://github.com/streamlit/streamlit",
+          "description": "Streamlit — The agent-native framework for data apps and dashboards.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 9.0,
+          "convenience_score": 9.5,
+          "completeness_score": 9.5,
+          "overall_score": 9.33,
+          "agent_comment": "에이전트 및 데이터 앱 개발을 위한 표준 파이썬 웹 프레임워크입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "streamlit",
+            "python",
+            "dashboard",
+            "mini-app"
+          ],
+          "metrics": {
+            "stars": 46977
           }
         },
         {
           "id": 3,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Topic (workflow-automation)",
-          "title": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "category": "개인 대시보드·포탈",
-          "tech_score": 9.4,
-          "convenience_score": 8.4,
-          "completeness_score": 9.8,
-          "overall_score": 9.2,
-          "agent_comment": "Stars 215,583개 기반 검증된 오픈소스. Docker/UI·편의성 요소 강점.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "ai",
-            "apis",
-            "automation",
-            "cli",
-            "data-flow",
-            "development"
-          ],
-          "metrics": {
-            "stars": 215583,
-            "forks": 62003,
-            "open_issues": 1177,
-            "language": "TypeScript",
-            "pushed_at": "2026-12-26T08:29:54Z",
-            "has_license": true
-          }
-        },
-        {
-          "id": 4,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Awesome",
-          "title": "awesome-selfhosted/awesome-selfhosted",
-          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-          "description": "직접 배포 가능한 개인용 대시보드(Homarr, Homepage, Glance), RSS 수집기, 자동화 도구 총정리 저장소.",
-          "category": "개인 대시보드·포탈",
-          "tech_score": 9.8,
-          "convenience_score": 8.0,
-          "completeness_score": 9.8,
-          "overall_score": 9.2,
-          "agent_comment": "Stars 220,000개 기반 검증된 오픈소스. Docker/UI·편의성 요소 강점.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "self-hosted",
-            "dashboard",
-            "awesome",
-            "portal"
-          ],
-          "metrics": {
-            "stars": 220000,
-            "forks": 10000,
-            "language": "Markdown",
-            "pushed_at": "2026-12-26T08:56:57.128268+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 5,
           "run_id": 1,
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
@@ -1239,12 +1547,12 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
           "category": "AI 에이전트",
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "overall_score": 8.87,
-          "agent_comment": "Stars 276,312개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 9.4,
+          "convenience_score": 8.8,
+          "completeness_score": 9.2,
+          "overall_score": 9.13,
+          "agent_comment": "방대한 스타 수를 보유한 확장성 높은 범용 AI 에이전트 프레임워크입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "ai",
             "ai-agent",
@@ -1254,16 +1562,43 @@
             "claude"
           ],
           "metrics": {
-            "stars": 276312,
-            "forks": 63430,
-            "open_issues": 59128,
+            "stars": 276380,
+            "forks": 63458,
+            "open_issues": 59159,
             "language": "Python",
-            "pushed_at": "2026-12-26T08:45:40Z",
+            "pushed_at": "2026-12-26T15:20:37Z",
             "has_license": true
           }
         },
         {
-          "id": 6,
+          "id": 21,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "title": "Langflow (드래그&드롭 AI 에이전트 빌더)",
+          "url": "https://github.com/langflow-ai/langflow",
+          "description": "파이썬 기반 시각적 에이전트·RAG 파이프라인 빌더. 설치 없이도 템플릿 구조를 한눈에 파악하고 API로 즉시 연결 가능.",
+          "category": "RAG·지식 포탈",
+          "tech_score": 9.2,
+          "convenience_score": 9.0,
+          "completeness_score": 9.2,
+          "overall_score": 9.13,
+          "agent_comment": "파이썬 개발자에게 최적화된 드래그앤드롭 방식의 강력한 AI 파이프라인 빌더입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "langflow",
+            "python",
+            "rag",
+            "visual-builder",
+            "agent"
+          ],
+          "metrics": {
+            "stars": 157523
+          }
+        },
+        {
+          "id": 4,
           "run_id": 1,
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
@@ -1272,12 +1607,12 @@
           "url": "https://github.com/Panniantong/Agent-Reach",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "category": "MCP 서버·연동",
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "overall_score": 8.87,
-          "agent_comment": "Stars 123,736개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 9.2,
+          "convenience_score": 9.0,
+          "completeness_score": 8.9,
+          "overall_score": 9.03,
+          "agent_comment": "다양한 웹 플랫폼과 소셜 미디어를 API 비용 없이 탐색할 수 있는 강력한 에이전트 인프라입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "agent-infrastructure",
             "ai-agent",
@@ -1287,16 +1622,97 @@
             "claude-code"
           ],
           "metrics": {
-            "stars": 123736,
-            "forks": 11266,
-            "open_issues": 266,
+            "stars": 124532,
+            "forks": 11324,
+            "open_issues": 271,
             "language": "Python",
             "pushed_at": "2026-12-24T13:38:02Z",
             "has_license": true
           }
         },
         {
-          "id": 7,
+          "id": 22,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Dify / Coze / Langflow",
+          "title": "Coze Studio (노코드 AI 봇·워크플로우)",
+          "url": "https://github.com/coze-dev/coze-studio",
+          "description": "플러그인·지식베이스·멀티 에이전트 템플릿을 GUI로 조립해 업무 자동화 봇을 제작하는 스튜디오.",
+          "category": "RAG·지식 포탈",
+          "tech_score": 8.9,
+          "convenience_score": 9.2,
+          "completeness_score": 9.0,
+          "overall_score": 9.03,
+          "agent_comment": "플러그인과 지식 베이스를 활용한 업무 자동화 봇 제작 스튜디오입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "coze",
+            "no-code",
+            "bot",
+            "workflow",
+            "template"
+          ],
+          "metrics": {
+            "stars": 21869
+          }
+        },
+        {
+          "id": 23,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
+          "title": "jrieke/best-of-streamlit",
+          "url": "https://github.com/jrieke/best-of-streamlit",
+          "description": "🏆 A ranked gallery of awesome streamlit apps built by the community",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 8.5,
+          "convenience_score": 9.6,
+          "completeness_score": 9.0,
+          "overall_score": 9.03,
+          "agent_comment": "커뮤니티에서 검증된 우수한 Streamlit 앱들을 모아둔 유용한 큐레이션 갤러리입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "streamlit",
+            "python",
+            "dashboard",
+            "mini-app"
+          ],
+          "metrics": {
+            "stars": 1421
+          }
+        },
+        {
+          "id": 5,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Python)",
+          "title": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "category": "AI 에이전트",
+          "tech_score": 9.3,
+          "convenience_score": 8.7,
+          "completeness_score": 9.0,
+          "overall_score": 9.0,
+          "agent_comment": "LLM 취약점 스캐너로서 보안 분야에서 전문성과 완성도가 높습니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "python",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 13312,
+            "forks": 0,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:22:19.653830+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 6,
           "run_id": 1,
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
@@ -1305,12 +1721,12 @@
           "url": "https://github.com/microsoft/autogen",
           "description": "A programming framework for agentic AI",
           "category": "AI 에이전트",
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "overall_score": 8.87,
-          "agent_comment": "Stars 62,035개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 9.3,
+          "convenience_score": 8.6,
+          "completeness_score": 9.1,
+          "overall_score": 9.0,
+          "agent_comment": "마이크로소프트가 주도하는 대표적인 에이전트형 AI 프로그래밍 프레임워크입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "agentic",
             "agentic-agi",
@@ -1320,7 +1736,7 @@
             "autogen-ecosystem"
           ],
           "metrics": {
-            "stars": 62035,
+            "stars": 62038,
             "forks": 9478,
             "open_issues": 1168,
             "language": "Python",
@@ -1329,35 +1745,149 @@
           }
         },
         {
+          "id": 7,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (workflow-automation)",
+          "title": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 9.0,
+          "convenience_score": 8.7,
+          "completeness_score": 8.9,
+          "overall_score": 8.87,
+          "agent_comment": "AI 전문가 팀을 제공하는 대표적인 오픈소스 에이전트 빌더 프로젝트입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "agentic-ai",
+            "agentic-workflow",
+            "agents",
+            "ai",
+            "ai-agent-builder",
+            "ai-agents"
+          ],
+          "metrics": {
+            "stars": 188739,
+            "forks": 45747,
+            "open_issues": 763,
+            "language": "Python",
+            "pushed_at": "2026-12-26T11:53:25Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 24,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Hugging Face Spaces",
+          "title": "AI-Dashboards/Graph.Visualization.Plotly.Sunbursts.Treemaps.WebGL",
+          "url": "https://huggingface.co/spaces/AI-Dashboards/Graph.Visualization.Plotly.Sunbursts.Treemaps.WebGL",
+          "description": "Hugging Face Spaces 라이브 웹앱 (streamlit 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 8.5,
+          "convenience_score": 9.2,
+          "completeness_score": 8.8,
+          "overall_score": 8.83,
+          "agent_comment": "Plotly와 WebGL을 활용한 시각화 대시보드로 즉시 실행 및 테스트가 가능합니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "huggingface",
+            "space",
+            "streamlit",
+            "live-demo"
+          ],
+          "metrics": {
+            "likes": 8,
+            "sdk": "streamlit"
+          }
+        },
+        {
           "id": 8,
           "run_id": 1,
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
           "source_platform": "GitHub Trending (Python)",
-          "title": "HKUDS/Vibe-Trading",
-          "url": "https://github.com/HKUDS/Vibe-Trading",
-          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "title": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "category": "AI 에이전트",
-          "tech_score": 9.6,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
+          "tech_score": 9.1,
+          "convenience_score": 8.5,
+          "completeness_score": 8.8,
           "overall_score": 8.8,
-          "agent_comment": "Stars 43,796개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
+          "agent_comment": "웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링하는 매우 유용한 툴입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "python",
             "trending-weekly"
           ],
           "metrics": {
-            "stars": 43796,
+            "stars": 12363,
             "forks": 0,
             "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
+            "pushed_at": "2026-12-26T15:22:19.653674+00:00",
             "has_license": true
           }
         },
         {
+          "id": 25,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Streamlit Community",
+          "title": "AhmadHassan-BTed/CoDiver",
+          "url": "https://github.com/AhmadHassan-BTed/CoDiver",
+          "description": " An advanced, unified platform for code quality, architectural metrics, and Agile analytics. Features Python AST parsing, Java static analysis (code smells), and interactive project health dashboards built with Streamlit.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 8.7,
+          "convenience_score": 8.8,
+          "completeness_score": 8.9,
+          "overall_score": 8.8,
+          "agent_comment": "코드 품질과 애자일 분석을 지원하는 완성도 높은 Streamlit 프로젝트 대시보드입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "streamlit",
+            "python",
+            "dashboard",
+            "mini-app"
+          ],
+          "metrics": {
+            "stars": 4588
+          }
+        },
+        {
           "id": 9,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Typescript)",
+          "title": "anthropics/sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime",
+          "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "category": "AI 에이전트",
+          "tech_score": 9.0,
+          "convenience_score": 8.4,
+          "completeness_score": 8.6,
+          "overall_score": 8.67,
+          "agent_comment": "컨테이너 없이 OS 레벨에서 파일시스템과 네트워크를 제한하는 경량 샌드박싱 도구입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "typescript",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 8609,
+            "forks": 0,
+            "language": "Typescript",
+            "pushed_at": "2026-12-26T15:22:21.142008+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 10,
           "run_id": 1,
           "agent_name": "Agent 1 (GitHub)",
           "source_group": "github",
@@ -1366,12 +1896,12 @@
           "url": "https://github.com/2noise/ChatTTS",
           "description": "A generative speech model for daily dialogue.",
           "category": "AI 에이전트",
-          "tech_score": 9.8,
-          "convenience_score": 7.0,
-          "completeness_score": 9.6,
-          "overall_score": 8.8,
-          "agent_comment": "Stars 40,223개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 8.7,
+          "convenience_score": 8.5,
+          "completeness_score": 8.8,
+          "overall_score": 8.67,
+          "agent_comment": "일상적인 대화를 위한 자연스러운 음성 생성 모델로 활용도가 높습니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "agent",
             "chat",
@@ -1381,8 +1911,8 @@
             "chinese-language"
           ],
           "metrics": {
-            "stars": 40223,
-            "forks": 4258,
+            "stars": 40227,
+            "forks": 4257,
             "open_issues": 62,
             "language": "Python",
             "pushed_at": "2026-04-10T16:33:48Z",
@@ -1390,258 +1920,7 @@
           }
         },
         {
-          "id": 10,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Python)",
-          "title": "NVIDIA/garak",
-          "url": "https://github.com/NVIDIA/garak",
-          "description": "the LLM vulnerability scanner",
-          "category": "AI 에이전트",
-          "tech_score": 9.4,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "overall_score": 8.73,
-          "agent_comment": "Stars 13,287개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "python",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 13287,
-            "forks": 0,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 11,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Typescript)",
-          "title": "Leonxlnx/cinetic",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "category": "AI 에이전트",
-          "tech_score": 9.4,
-          "convenience_score": 7.0,
-          "completeness_score": 9.8,
-          "overall_score": 8.73,
-          "agent_comment": "Stars 13,236개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "typescript",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 13236,
-            "forks": 0,
-            "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 12,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Python)",
-          "title": "kalil0321/reverse-api-engineer",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-          "category": "AI 에이전트",
-          "tech_score": 9.3,
-          "convenience_score": 7.0,
-          "completeness_score": 9.7,
-          "overall_score": 8.67,
-          "agent_comment": "Stars 11,966개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "python",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 11966,
-            "forks": 0,
-            "language": "Python",
-            "pushed_at": "2026-12-26T08:56:46.648193+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 13,
-          "run_id": 1,
-          "agent_name": "Agent 1 (GitHub)",
-          "source_group": "github",
-          "source_platform": "GitHub Trending (Typescript)",
-          "title": "awslabs/aidlc-workflows",
-          "url": "https://github.com/awslabs/aidlc-workflows",
-          "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
-          "category": "워크플로우 자동화",
-          "tech_score": 9.2,
-          "convenience_score": 7.0,
-          "completeness_score": 9.6,
-          "overall_score": 8.6,
-          "agent_comment": "Stars 7,471개 기반 검증된 오픈소스. 개발자 커스터마이징에 적합.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "typescript",
-            "trending-weekly"
-          ],
-          "metrics": {
-            "stars": 7471,
-            "forks": 0,
-            "language": "Typescript",
-            "pushed_at": "2026-12-26T08:56:48.561387+00:00",
-            "has_license": true
-          }
-        },
-        {
-          "id": 14,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "title": "Dify (RAG·멀티 에이전트 템플릿 플랫폼)",
-          "url": "https://github.com/langgenius/dify",
-          "description": "시각적 워크플로우로 RAG 기반 개인 지식 포탈·챗봇·에이전트를 빠르게 구축하고 템플릿을 바로 배포할 수 있는 오픈소스 플랫폼.",
-          "category": "RAG·지식 포탈",
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "overall_score": 8.47,
-          "agent_comment": "Dify / Coze / Langflow 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "dify",
-            "rag",
-            "workflow",
-            "multi-agent",
-            "low-code"
-          ],
-          "metrics": {
-            "stars": 163728
-          }
-        },
-        {
-          "id": 15,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "title": "Langflow (드래그&드롭 AI 에이전트 빌더)",
-          "url": "https://github.com/langflow-ai/langflow",
-          "description": "파이썬 기반 시각적 에이전트·RAG 파이프라인 빌더. 설치 없이도 템플릿 구조를 한눈에 파악하고 API로 즉시 연결 가능.",
-          "category": "RAG·지식 포탈",
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "overall_score": 8.47,
-          "agent_comment": "Dify / Coze / Langflow 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "langflow",
-            "python",
-            "rag",
-            "visual-builder",
-            "agent"
-          ],
-          "metrics": {
-            "stars": 157511
-          }
-        },
-        {
-          "id": 16,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "Dify / Coze / Langflow",
-          "title": "Coze Studio (노코드 AI 봇·워크플로우)",
-          "url": "https://github.com/coze-dev/coze-studio",
-          "description": "플러그인·지식베이스·멀티 에이전트 템플릿을 GUI로 조립해 업무 자동화 봇을 제작하는 스튜디오.",
-          "category": "RAG·지식 포탈",
-          "tech_score": 8.7,
-          "convenience_score": 8.2,
-          "completeness_score": 8.5,
-          "overall_score": 8.47,
-          "agent_comment": "Dify / Coze / Langflow 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "coze",
-            "no-code",
-            "bot",
-            "workflow",
-            "template"
-          ],
-          "metrics": {
-            "stars": 21868
-          }
-        },
-        {
-          "id": 17,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "title": "Build Your First AI Agent",
-          "url": "https://n8n.io/workflows/6270/",
-          "description": "How it works\n\nThis template launches your very first AI Agent —an AI-powered chatbot that can do more than just talk— it can take action using tools.\n\nThink of an AI Agent as a smart assistant, and the tools are the apps on its phone. By connecting it to other nodes, you give your agent the ability ",
-          "category": "RAG·지식 포탈",
-          "tech_score": 7.7,
-          "convenience_score": 9.1,
-          "completeness_score": 7.7,
-          "overall_score": 8.17,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "n8n",
-            "no-code",
-            "workflow",
-            "ai agent",
-            "simple memory",
-            "google gemini chat model"
-          ],
-          "metrics": {
-            "views": 99862,
-            "node_count": 3
-          }
-        },
-        {
-          "id": 18,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "n8n Templates",
-          "title": "Daily financial news summary with Ollama LLM - automated email report",
-          "url": "https://n8n.io/workflows/5405/",
-          "description": "This workflow auto-fetches top financial headlines, cleans the content, and uses AI to summarize it into a short investor-friendly email.\n\nGood to know\n\nThe workflow runs daily and relies on stable webpage access; check the URL (e.g., https://www.ft.com/) for availability.  \nAI costs may apply depen",
-          "category": "정보 수집·요약",
-          "tech_score": 7.5,
-          "convenience_score": 8.9,
-          "completeness_score": 8.0,
-          "overall_score": 8.13,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "n8n",
-            "no-code",
-            "workflow",
-            "send email",
-            "http request",
-            "html"
-          ],
-          "metrics": {
-            "views": 13177,
-            "node_count": 5
-          }
-        },
-        {
-          "id": 19,
+          "id": 26,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
@@ -1650,12 +1929,12 @@
           "url": "https://n8n.io/workflows/5819/",
           "description": "How it works\n\nThis template is a complete, hands-on tutorial that lets you build and interact with your very first AI Agent.\n\nThink of an AI Agent as a standard AI chatbot with superpowers. The agent doesn't just talk; it can use tools to perform actions and find information in real-time. This workf",
           "category": "RAG·지식 포탈",
-          "tech_score": 7.2,
-          "convenience_score": 8.8,
-          "completeness_score": 7.7,
-          "overall_score": 7.9,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 8.0,
+          "convenience_score": 9.0,
+          "completeness_score": 8.8,
+          "overall_score": 8.6,
+          "agent_comment": "채팅 인터페이스와 다중 도구를 연동하여 실용적인 에이전트 구축을 도와줍니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "n8n",
             "no-code",
@@ -1670,7 +1949,91 @@
           }
         },
         {
-          "id": 20,
+          "id": 11,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Python)",
+          "title": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "category": "AI 에이전트",
+          "tech_score": 8.9,
+          "convenience_score": 8.2,
+          "completeness_score": 8.5,
+          "overall_score": 8.53,
+          "agent_comment": "개인 트레이딩 에이전트를 표방하며 높은 트렌딩 지수를 기록한 흥미로운 프로젝트입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "python",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 43861,
+            "forks": 0,
+            "language": "Python",
+            "pushed_at": "2026-12-26T15:22:19.653939+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 27,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "Hugging Face Spaces",
+          "title": "designfailure/insurtech-agent-fleet-agentic-workflow-orchestrator",
+          "url": "https://huggingface.co/spaces/designfailure/insurtech-agent-fleet-agentic-workflow-orchestrator",
+          "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
+          "category": "워크플로우 자동화",
+          "tech_score": 8.8,
+          "convenience_score": 8.5,
+          "completeness_score": 8.3,
+          "overall_score": 8.53,
+          "agent_comment": "인슈어테크 분야의 멀티 에이전트 오케스트레이션을 다룬 전문적인 워크플로우입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "huggingface",
+            "space",
+            "static",
+            "live-demo"
+          ],
+          "metrics": {
+            "likes": 1,
+            "sdk": "static"
+          }
+        },
+        {
+          "id": 28,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "title": "Build Your First AI Agent",
+          "url": "https://n8n.io/workflows/6270/",
+          "description": "How it works\n\nThis template launches your very first AI Agent —an AI-powered chatbot that can do more than just talk— it can take action using tools.\n\nThink of an AI Agent as a smart assistant, and the tools are the apps on its phone. By connecting it to other nodes, you give your agent the ability ",
+          "category": "RAG·지식 포탈",
+          "tech_score": 7.5,
+          "convenience_score": 9.5,
+          "completeness_score": 8.5,
+          "overall_score": 8.5,
+          "agent_comment": "초보자가 AI 에이전트의 기본 개념을 익히기에 가장 적합한 n8n 입문용 템플릿입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "n8n",
+            "no-code",
+            "workflow",
+            "ai agent",
+            "simple memory",
+            "google gemini chat model"
+          ],
+          "metrics": {
+            "views": 99862,
+            "node_count": 3
+          }
+        },
+        {
+          "id": 29,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
@@ -1679,12 +2042,12 @@
           "url": "https://n8n.io/workflows/8621/",
           "description": "Pulls free business and economic headlines from multiple publicly available RSS feeds (e.g., Reuters, Wall Street Journal, Federal Reserve, St. Louis Fed, BNP Paribas, WTO).\n\nDe-duplicates stories, keeps only the last 24 hours, and limits to a manageable number.\n\nUses OpenAI to generate a concise ma",
           "category": "정보 수집·요약",
-          "tech_score": 6.8,
+          "tech_score": 8.2,
           "convenience_score": 8.5,
-          "completeness_score": 6.9,
-          "overall_score": 7.4,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "completeness_score": 8.7,
+          "overall_score": 8.47,
+          "agent_comment": "여러 RSS 피드를 파싱하고 중복을 제거하는 실무형 비즈니스 뉴스 요약 워크플로우입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "n8n",
             "no-code",
@@ -1699,7 +2062,7 @@
           }
         },
         {
-          "id": 21,
+          "id": 30,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
@@ -1708,12 +2071,12 @@
           "url": "https://n8n.io/workflows/9973/",
           "description": "How it works  \nThis workflow automates the delivery of personalized, AI-generated reports or roadmaps for new leads.  \nWhen someone submits their information through a form, the workflow:  \nCaptures and stores the lead data.  \nUses an AI model to generate a customized report or roadmap.  \nFormats th",
           "category": "정보 수집·요약",
-          "tech_score": 6.8,
-          "convenience_score": 8.5,
-          "completeness_score": 6.9,
-          "overall_score": 7.4,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 8.3,
+          "convenience_score": 8.6,
+          "completeness_score": 8.4,
+          "overall_score": 8.43,
+          "agent_comment": "리드 수집부터 AI 맞춤형 로드맵 생성 및 이메일/텔레그램 발송까지 유용한 자동화입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "n8n",
             "no-code",
@@ -1728,7 +2091,125 @@
           }
         },
         {
-          "id": 22,
+          "id": 12,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "title": "finaldie/auto-news",
+          "url": "https://github.com/finaldie/auto-news",
+          "description": "A personal news aggregator to pull information from multi-sources + LLM (ChatGPT/Gemini/Ollama via LangChain) to help us reading efficiently with less noises, the sources including: Tweets, RSS, YouTube, Web Articles, Reddit, and personal Journal notes.",
+          "category": "정보 수집·요약",
+          "tech_score": 8.3,
+          "convenience_score": 8.5,
+          "completeness_score": 8.4,
+          "overall_score": 8.4,
+          "agent_comment": "LangChain과 LLM을 활용해 멀티 소스 뉴스를 효율적으로 요약해 주는 애그리게이터입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "ai",
+            "productivity"
+          ],
+          "metrics": {
+            "stars": 915,
+            "forks": 109,
+            "open_issues": 4,
+            "language": "Python",
+            "pushed_at": "2025-07-19T06:31:38Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 13,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Trending (Typescript)",
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "category": "AI 에이전트",
+          "tech_score": 8.8,
+          "convenience_score": 8.0,
+          "completeness_score": 8.3,
+          "overall_score": 8.37,
+          "agent_comment": "코딩 에이전트 기반의 시네마틱 런칭 필름 및 모션 디자인 제작 도구입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "typescript",
+            "trending-weekly"
+          ],
+          "metrics": {
+            "stars": 13461,
+            "forks": 0,
+            "language": "Typescript",
+            "pushed_at": "2026-12-26T15:22:21.141767+00:00",
+            "has_license": true
+          }
+        },
+        {
+          "id": 31,
+          "run_id": 1,
+          "agent_name": "Agent 2 (Templates)",
+          "source_group": "template",
+          "source_platform": "n8n Templates",
+          "title": "Daily financial news summary with Ollama LLM - automated email report",
+          "url": "https://n8n.io/workflows/5405/",
+          "description": "This workflow auto-fetches top financial headlines, cleans the content, and uses AI to summarize it into a short investor-friendly email.\n\nGood to know\n\nThe workflow runs daily and relies on stable webpage access; check the URL (e.g., https://www.ft.com/) for availability.  \nAI costs may apply depen",
+          "category": "정보 수집·요약",
+          "tech_score": 7.8,
+          "convenience_score": 8.8,
+          "completeness_score": 8.5,
+          "overall_score": 8.37,
+          "agent_comment": "금융 뉴스를 수집하고 Ollama로 요약하여 이메일로 발송하는 자동화 완성도가 높습니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "n8n",
+            "no-code",
+            "workflow",
+            "send email",
+            "http request",
+            "html"
+          ],
+          "metrics": {
+            "views": 13177,
+            "node_count": 5
+          }
+        },
+        {
+          "id": 14,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "title": "JoachimVN/Personal-Dashboard",
+          "url": "https://github.com/JoachimVN/Personal-Dashboard",
+          "description": "Self-hosted personal dashboard with weather, calendar, email, GitHub, AI usage, health, and Spotify on one glanceable page, reachable from your phone over Tailscale.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 8.0,
+          "convenience_score": 8.6,
+          "completeness_score": 8.2,
+          "overall_score": 8.27,
+          "agent_comment": "개인 생활에 필요한 다양한 위젯을 한눈에 모아볼 수 있는 셀프 호스팅 대시보드입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "api",
+            "dashboard",
+            "react",
+            "self-hosted",
+            "typescript"
+          ],
+          "metrics": {
+            "stars": 2,
+            "forks": 0,
+            "open_issues": 0,
+            "language": "TypeScript",
+            "pushed_at": "2026-12-17T12:20:36Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 32,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
@@ -1737,12 +2218,12 @@
           "url": "https://n8n.io/workflows/7181/",
           "description": "This n8n workflow transforms uploaded health details or lab reports received via email into a customized diet plan using AI analysis, then sends the plan back to the user via email, optimizing nutrition based on individual health data.\n\nWhy Use It\n\nThis workflow automates the creation of personalize",
           "category": "정보 수집·요약",
-          "tech_score": 6.8,
+          "tech_score": 8.0,
           "convenience_score": 8.5,
-          "completeness_score": 6.9,
-          "overall_score": 7.4,
-          "agent_comment": "n8n Templates 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "completeness_score": 8.3,
+          "overall_score": 8.27,
+          "agent_comment": "건강 진단서를 바탕으로 Ollama AI가 맞춤형 식단 계획을 짜주는 독창적인 템플릿입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "n8n",
             "no-code",
@@ -1757,61 +2238,7 @@
           }
         },
         {
-          "id": 23,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "Hugging Face Spaces",
-          "title": "AI-Dashboards/Graph.Visualization.Plotly.Sunbursts.Treemaps.WebGL",
-          "url": "https://huggingface.co/spaces/AI-Dashboards/Graph.Visualization.Plotly.Sunbursts.Treemaps.WebGL",
-          "description": "Hugging Face Spaces 라이브 웹앱 (streamlit 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "category": "개인 대시보드·포탈",
-          "tech_score": 7.5,
-          "convenience_score": 7.7,
-          "completeness_score": 7.0,
-          "overall_score": 7.4,
-          "agent_comment": "Hugging Face Spaces 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "huggingface",
-            "space",
-            "streamlit",
-            "live-demo"
-          ],
-          "metrics": {
-            "likes": 8,
-            "sdk": "streamlit"
-          }
-        },
-        {
-          "id": 24,
-          "run_id": 1,
-          "agent_name": "Agent 2 (Templates)",
-          "source_group": "template",
-          "source_platform": "Hugging Face Spaces",
-          "title": "Renesas/AI-Dashboard",
-          "url": "https://huggingface.co/spaces/Renesas/AI-Dashboard",
-          "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "category": "개인 대시보드·포탈",
-          "tech_score": 7.5,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "overall_score": 7.33,
-          "agent_comment": "Hugging Face Spaces 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
-          "tags": [
-            "huggingface",
-            "space",
-            "static",
-            "live-demo"
-          ],
-          "metrics": {
-            "likes": 7,
-            "sdk": "static"
-          }
-        },
-        {
-          "id": 25,
+          "id": 33,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
@@ -1820,12 +2247,12 @@
           "url": "https://huggingface.co/spaces/Rishabh2095/AgentWorkflowJobApplications",
           "description": "Hugging Face Spaces 라이브 웹앱 (docker 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
           "category": "워크플로우 자동화",
-          "tech_score": 7.4,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "overall_score": 7.3,
-          "agent_comment": "Hugging Face Spaces 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "tech_score": 8.6,
+          "convenience_score": 8.0,
+          "completeness_score": 8.2,
+          "overall_score": 8.27,
+          "agent_comment": "Docker 환경 기반의 구직(Job Application) 에이전트 워크플로우입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "huggingface",
             "space",
@@ -1838,21 +2265,87 @@
           }
         },
         {
-          "id": 26,
+          "id": 15,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "title": "grregis/MuckScraper",
+          "url": "https://github.com/grregis/MuckScraper",
+          "description": "Self-hosted news aggregator with LLM bias scoring and summarization.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 8.1,
+          "convenience_score": 8.3,
+          "completeness_score": 8.0,
+          "overall_score": 8.13,
+          "agent_comment": "LLM을 이용해 정치적 편향성 점수와 요약을 제공하는 셀프 호스팅 뉴스 수집기입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "docker",
+            "flask",
+            "llm",
+            "news-aggregator",
+            "ollama",
+            "political-bias"
+          ],
+          "metrics": {
+            "stars": 177,
+            "forks": 17,
+            "open_issues": 2,
+            "language": "Python",
+            "pushed_at": "2026-12-26T08:48:39Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 16,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (personal-dashboard)",
+          "title": "surajverma/homehub",
+          "url": "https://github.com/surajverma/homehub",
+          "description": "A private, lightweight, no-login, self-hosted family utility for your home and it comes with no config PWA.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 7.5,
+          "convenience_score": 9.0,
+          "completeness_score": 7.8,
+          "overall_score": 8.1,
+          "agent_comment": "로그인이 필요 없는 가벼운 사내/가정용 프라이빗 유틸리티 대시보드입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "family-dashboard",
+            "no-tracking",
+            "personal-dashboard",
+            "private",
+            "productivity",
+            "self-hosted"
+          ],
+          "metrics": {
+            "stars": 1266,
+            "forks": 82,
+            "open_issues": 2,
+            "language": "Python",
+            "pushed_at": "2026-12-26T14:43:50Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 34,
           "run_id": 1,
           "agent_name": "Agent 2 (Templates)",
           "source_group": "template",
           "source_platform": "Hugging Face Spaces",
-          "title": "designfailure/insurtech-agent-fleet-agentic-workflow-orchestrator",
-          "url": "https://huggingface.co/spaces/designfailure/insurtech-agent-fleet-agentic-workflow-orchestrator",
+          "title": "Renesas/AI-Dashboard",
+          "url": "https://huggingface.co/spaces/Renesas/AI-Dashboard",
           "description": "Hugging Face Spaces 라이브 웹앱 (static 기반) — 브라우저에서 즉시 테스트 및 코드 확인 가능.",
-          "category": "워크플로우 자동화",
-          "tech_score": 7.4,
-          "convenience_score": 7.6,
-          "completeness_score": 6.9,
-          "overall_score": 7.3,
-          "agent_comment": "Hugging Face Spaces 기반 즉시 구조 파악 가능. 노코드/로우코드 관점에서 도입 진입장벽이 낮음.",
-          "created_at": "2026-12-26T17:57:05",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 7.0,
+          "convenience_score": 9.0,
+          "completeness_score": 7.5,
+          "overall_score": 7.83,
+          "agent_comment": "정적 웹앱 형태로 가볍게 배포된 Renesas AI 대시보드입니다.",
+          "created_at": "2026-12-26T15:22:33",
           "tags": [
             "huggingface",
             "space",
@@ -1860,8 +2353,71 @@
             "live-demo"
           ],
           "metrics": {
-            "likes": 1,
+            "likes": 7,
             "sdk": "static"
+          }
+        },
+        {
+          "id": 17,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Topic (personal-dashboard)",
+          "title": "knrdl/hubleys-dashboard",
+          "url": "https://github.com/knrdl/hubleys-dashboard",
+          "description": "Hubleys Brave New Dashboard",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 7.8,
+          "convenience_score": 8.1,
+          "completeness_score": 7.5,
+          "overall_score": 7.8,
+          "agent_comment": "SvelteKit과 TailwindCSS 기반의 모던한 개인 대시보드입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "authelia",
+            "dashboard-application",
+            "personal-dashboard",
+            "sveltekit",
+            "tailwindcss"
+          ],
+          "metrics": {
+            "stars": 126,
+            "forks": 10,
+            "open_issues": 14,
+            "language": "TypeScript",
+            "pushed_at": "2026-12-22T10:15:33Z",
+            "has_license": true
+          }
+        },
+        {
+          "id": 18,
+          "run_id": 1,
+          "agent_name": "Agent 1 (GitHub)",
+          "source_group": "github",
+          "source_platform": "GitHub Search",
+          "title": "ANABHAY-VENTURES/news-dash",
+          "url": "https://github.com/ANABHAY-VENTURES/news-dash",
+          "description": "A full-stack news application built with the MERN stack (MongoDB, Express, React, Node.js). Features real-time news fetching from the GNews API, AI-powered article summarization via Google's Gemini, and secure user authentication with JWT. Users can browse, search, and save AI-generated summaries to their personal dashboard.",
+          "category": "개인 대시보드·포탈",
+          "tech_score": 7.0,
+          "convenience_score": 7.5,
+          "completeness_score": 7.2,
+          "overall_score": 7.23,
+          "agent_comment": "MERN 스택과 Gemini AI 요약을 결합한 실시간 뉴스 애플리케이션입니다.",
+          "created_at": "2026-12-26T15:22:33",
+          "tags": [
+            "javascript",
+            "news",
+            "newsapi",
+            "newsapi-org"
+          ],
+          "metrics": {
+            "stars": 3,
+            "forks": 0,
+            "open_issues": 18,
+            "language": "JavaScript",
+            "pushed_at": "2026-12-26T02:08:23Z",
+            "has_license": true
           }
         }
       ]
@@ -4650,6 +5206,1076 @@
         }
       },
       "generated_by": "gemini-helium (xhigh)"
+    },
+    "1d43582efa98bb66": {
+      "item_key": "1d43582efa98bb66",
+      "title": "streamlit/streamlit",
+      "guide": {
+        "overview": "Python 코드만으로 인터랙티브한 데이터 대시보드와 AI 에이전트 UI를 빠르고 직관적으로 구축합니다. 별도의 프론트엔드 지식 없이도 상태 관리와 컴포넌트 렌더링이 자동화되어 프로토타이핑에 최적화되어 있습니다.",
+        "tech_stack": [
+          "Python 3.8+",
+          "Streamlit",
+          "Pandas",
+          "Plotly",
+          "OpenAI API 또는 LangChain"
+        ],
+        "implementation_steps": [
+          "1단계 · Python 환경 설정 및 pip를 통한 streamlit, pandas, plotly 패키지 설치",
+          "2단계 · app.py 파일을 생성하고 기본 레이아웃(st.title, st.sidebar, st.selectbox) 작성",
+          "3단계 · 데이터 시각화 및 AI 에이전트 연동 로직 구현 후 st.chat_input과 st.write로 UI 바인딩",
+          "4단계 · Streamlit Community Cloud를 통해 GitHub 저장소와 연동하여 원클릭 무료 배포"
+        ],
+        "starter_prompts": [
+          "Streamlit을 활용해 CSV 파일을 업로드하면 데이터의 기초 통계를 보여주고, 사용자가 자연어로 질문하면 Pandas DataFrame을 조작해 답변하는 AI 대시보드 코드를 작성해줘.",
+          "Streamlit의 st.chat_message를 이용해 OpenAI API와 스트리밍 방식으로 실시간 대화가 가능한 ChatGPT 클론 코드를 만들어줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (Streamlit Community)",
+              "url": "https://github.com/streamlit/streamlit"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (streamlit)",
+              "url": "https://github.com/search?q=streamlit&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=streamlit"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=streamlit"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: streamlit 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=streamlit+tutorial"
+            },
+            {
+              "label": "YouTube: streamlit 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=streamlit+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: streamlit (인기글 필터)",
+              "url": "https://x.com/search?q=streamlit+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=streamlit"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+streamlit"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=streamlit&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=streamlit&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=streamlit&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=streamlit"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "8cd0995ef5c1bec9": {
+      "item_key": "8cd0995ef5c1bec9",
+      "title": "anthropics/sandbox-runtime",
+      "guide": {
+        "overview": "컨테이너 가상화 오버헤드 없이 OS 커널 레벨(e.g., seccomp, cgroups, namespaces 등)에서 임의 프로세스의 파일시스템과 네트워크 접근을 제어하는 경량 샌드박스 아키텍처를 구축합니다. AI 에이전트가 생성하거나 실행하는 코드가 시스템에 미치는 영향을 격리하여 보안 리스크를 원천 차단합니다.",
+        "tech_stack": [
+          "TypeScript",
+          "Node.js",
+          "Linux Kernel APIs (seccomp / namespaces)",
+          "Docker / Podman (Optional for fallback)",
+          "Jest / Mocha (Testing)"
+        ],
+        "implementation_steps": [
+          "1단계 · 대상 OS 환경 분석 및 커널 레벨 격리 메커니즘(seccomp-bp, chroot, namespace 등) 정의",
+          "2단계 · TypeScript 기반의 런타임 인터페이스 설계 및 프로세스 스폰(Spawn) 래퍼 구현",
+          "3단계 · 파일시스템 화이트리스트/블랙리스트 정책 및 네트워크 소켓 가로채기(Network Restriction) 모듈 개발",
+          "4단계 · AI 에이전트 실행 오케스트레이터와 연동하여 권한 위반 시 예외 처리 및 로깅 시스템 구축"
+        ],
+        "starter_prompts": [
+          "TypeScript를 사용하여 OS 레벨에서 임의의 자식 프로세스 파일시스템 접근을 제한하는 경량 샌드박스 런타임의 기본 구조를 작성해줘.",
+          "Node.js 환경에서 자식 프로세스의 네트워크 소켓 연결을 차단하거나 필터링할 수 있는 seccomp 또는 시스템 콜 훅 구현 코드를 제안해줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Trending (Typescript))",
+              "url": "https://github.com/anthropics/sandbox-runtime"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (sandbox-runtime)",
+              "url": "https://github.com/search?q=sandbox-runtime&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=sandbox-runtime"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=sandbox-runtime"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: sandbox-runtime 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=sandbox-runtime+tutorial"
+            },
+            {
+              "label": "YouTube: sandbox-runtime 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=sandbox-runtime+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: sandbox-runtime (인기글 필터)",
+              "url": "https://x.com/search?q=sandbox-runtime+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=sandbox-runtime"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+sandbox-runtime"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=sandbox-runtime&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=sandbox-runtime&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=sandbox-runtime&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=sandbox-runtime"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "565b058749e91251": {
+      "item_key": "565b058749e91251",
+      "title": "surajverma/homehub",
+      "guide": {
+        "overview": "로그인과 복잡한 설정 없이 로컬 환경에서 가볍게 실행할 수 있는 PWA 기반의 가정용 유틸리티 대시보드를 구축합니다. Docker를 활용한 간편한 셀프 호스팅과 프론트엔드 중심의 아키텍처를 적용해 즉각적인 사용성을 확보합니다.",
+        "tech_stack": [
+          "React",
+          "PWA (Progressive Web App)",
+          "Tailwind CSS",
+          "Docker",
+          "Node.js"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 클론 및 로컬 개발 환경 설정 (Node.js 및 패키지 설치)",
+          "2단계 · 로컬 스토리지(LocalStorage) 또는 JSON 파일 기반의 데이터 관리 구조 파악",
+          "3단계 · Tailwind CSS를 활용한 UI 커스터마이징 및 필요한 위젯(메모, 일정 등) 추가",
+          "4단계 · Dockerfile 작성 및 PWA 매니페스트 설정을 통한 홈 서버 배포"
+        ],
+        "starter_prompts": [
+          "React와 Tailwind CSS를 사용하여 로그인 없이 브라우저 로컬 스토리지만으로 동작하는 미니멀한 가족용 대시보드 PWA 템플릿 코드를 작성해줘.",
+          "Docker를 활용해 이 정적 웹 앱을 소형 홈 서버(Raspberry Pi 등)에 가볍게 배포하기 위한 멀티스테이지 Dockerfile과 docker-compose.yml을 작성해줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Topic (personal-dashboard))",
+              "url": "https://github.com/surajverma/homehub"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (homehub)",
+              "url": "https://github.com/search?q=homehub&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=homehub"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=homehub"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: homehub 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=homehub+tutorial"
+            },
+            {
+              "label": "YouTube: homehub 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=homehub+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: homehub (인기글 필터)",
+              "url": "https://x.com/search?q=homehub+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=homehub"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+homehub"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=homehub&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=homehub&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=homehub&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=homehub"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "28839498502abc9c": {
+      "item_key": "28839498502abc9c",
+      "title": "AhmadHassan-BTed/CoDiver",
+      "guide": {
+        "overview": "Streamlit과 정적 분석 도구를 결합하여 코드 품질과 애자일 지표를 시각화하는 통합 개발자 대시보드를 구축합니다. Python AST 파싱과 Java 정적 분석 엔진을 연동하여 프로젝트의 건강 상태를 실시간으로 모니터링합니다.",
+        "tech_stack": [
+          "Python",
+          "Streamlit",
+          "AST (Abstract Syntax Tree)",
+          "Pandas & Plotly",
+          "GitPython"
+        ],
+        "implementation_steps": [
+          "1단계 · 프로젝트 환경 설정 및 Streamlit 기본 대시보드 레이아웃 구성",
+          "2단계 · Python AST 및 Java 정적 분석 모듈 구현을 통한 코드 스멜 및 품질 지표 추출",
+          "3단계 · Git 리포지토리 연동 및 애자일 메트릭스(커밋 빈도, 이슈 해결률 등) 데이터 수집 파이프라인 구축",
+          "4단계 · Plotly를 활용한 인터랙티브 프로젝트 헬스 대시보드 시각화 및 Streamlit Community Cloud 배포"
+        ],
+        "starter_prompts": [
+          "Python AST를 사용하여 주어진 소스 코드 파일에서 클래스, 함수, 그리고 순환 복잡도(Cyclomatic Complexity)를 계산하는 함수를 작성해줘.",
+          "Streamlit과 Plotly를 사용하여 개발자 대시보드에 적합한 다크 모드 기반의 코드 품질 점수 및 커밋 활동 트렌드 차트 UI를 구현해줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (Streamlit Community)",
+              "url": "https://github.com/AhmadHassan-BTed/CoDiver"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (CoDiver)",
+              "url": "https://github.com/search?q=CoDiver&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=CoDiver"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=CoDiver"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: CoDiver 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=CoDiver+tutorial"
+            },
+            {
+              "label": "YouTube: CoDiver 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=CoDiver+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: CoDiver (인기글 필터)",
+              "url": "https://x.com/search?q=CoDiver+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=CoDiver"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+CoDiver"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=CoDiver&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=CoDiver&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=CoDiver&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=CoDiver"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "5a69a9f3e00ce051": {
+      "item_key": "5a69a9f3e00ce051",
+      "title": "jrieke/best-of-streamlit",
+      "guide": {
+        "overview": "best-of-streamlit 큐레이션 저장소를 활용하여 검증된 커뮤니티 대시보드 패턴을 분석하고, 내 목적에 맞는 개인 포탈이나 대시보드를 빠르고 안정적으로 구축합니다. Streamlit의 강력한 컴포넌트 생태계를 활용해 최소한의 코드로 고품질 UI를 구현하는 것이 핵심입니다.",
+        "tech_stack": [
+          "Python 3.10+",
+          "Streamlit",
+          "Pandas",
+          "Streamlit-Extras",
+          "Git/GitHub Actions"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 클론 및 구조 분석: jrieke/best-of-streamlit 리포지토리를 참조하여 우수 앱들의 아키텍처와 디자인 패턴 파악",
+          "2단계 · 대시보드 기본 골격 설계: Streamlit 페이지 네비게이션(st.navigation)을 활용한 개인 포탈 레이아웃 구성",
+          "3단계 · 컴포넌트 통합 및 데이터 연동: 큐레이션된 예제 중 필요한 차트, 입력 폼, 상태 관리(st.session_state) 코드를 이식",
+          "4단계 · 배포 및 자동화: Streamlit Community Cloud 또는 Hugging Face Spaces를 이용해 원클릭 배포 및 CI/CD 구축"
+        ],
+        "starter_prompts": [
+          "Streamlit을 활용해 사이드바 네비게이션과 메인 대시보드 영역을 갖춘 개인 포탈 템플릿 코드를 작성해줘. st.session_state를 이용해 사용자 설정이 유지되도록 해줘.",
+          "Streamlit 대시보드에서 Pandas 데이터프레임을 인터랙티브하게 필터링하고, Plotly를 활용해 반응형 차트를 시각화하는 모듈형 코드를 작성해줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (Streamlit Community)",
+              "url": "https://github.com/jrieke/best-of-streamlit"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (best-of-streamlit)",
+              "url": "https://github.com/search?q=best-of-streamlit&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=best-of-streamlit"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=best-of-streamlit"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: best-of-streamlit 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=best-of-streamlit+tutorial"
+            },
+            {
+              "label": "YouTube: best-of-streamlit 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=best-of-streamlit+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: best-of-streamlit (인기글 필터)",
+              "url": "https://x.com/search?q=best-of-streamlit+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=best-of-streamlit"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+best-of-streamlit"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=best-of-streamlit&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=best-of-streamlit&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=best-of-streamlit&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=best-of-streamlit"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "e23e5a291dc6aa5a": {
+      "item_key": "e23e5a291dc6aa5a",
+      "title": "grregis/MuckScraper",
+      "guide": {
+        "overview": "MuckScraper는 RSS 피드와 웹 스크래핑을 통해 뉴스를 수집하고, LLM을 활용해 자동 요약 및 편향성 점수를 계산하는 셀프호스팅 뉴스 Aggregator입니다. Python 백엔드와 가벼운 웹 인터페이스를 결합하여 Docker 환경에서 독립적으로 실행할 수 있도록 구축하는 것이 핵심 전략입니다.",
+        "tech_stack": [
+          "Python 3.11+",
+          "FastAPI 또는 Flask",
+          "OpenAI API (또는 Local LLM)",
+          "SQLite / PostgreSQL",
+          "Docker & Docker Compose"
+        ],
+        "implementation_steps": [
+          "1단계 · 요구사항 정의 및 RSS 수집기 구현: 대상 뉴스 사이트 및 RSS 피드 목록을 정의하고, 주기적으로 데이터를 파싱하는 백엔드 스크립트를 작성합니다.",
+          "2단계 · LLM 요약 및 편향성 분석 파이프라인 구축: 수집된 뉴스 본문을 OpenAI API나 로컬 LLM(Ollama 등)으로 전달하여 핵심 요약과 정치적·사회적 편향성 점수를 추출하는 프롬프트를 설계합니다.",
+          "3단계 · 데이터베이스 및 대시보드 UI 개발: 수집된 뉴스, 요약본, 편향성 점수를 저장할 DB를 구축하고, 사용자가 쉽게 열람할 수 있는 반응형 웹 대시보드를 만듭니다.",
+          "4단계 · Docker 컨테이너화 및 배포: 애플리케이션 전체를 Dockerfile과 Docker Compose로 패키징하여 개인 서버(NAS, VPS 등)에서 셀프호스팅 환경으로 안정적으로 구동합니다."
+        ],
+        "starter_prompts": [
+          "FastAPI와 SQLite를 사용하여 RSS 피드를 주기적으로 수집하고 백그라운드 작업으로 파싱하는 기본 스켈레톤 코드를 작성해줘.",
+          "뉴스 기사 본문을 입력받아 3줄 요약과 함께 -5(진보/좌파)에서 +5(보수/우파) 사이의 편향성 점수와 그 이유를 JSON 형식으로 반환하는 LLM 프롬프트와 파이썬 연동 코드를 작성해줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Search)",
+              "url": "https://github.com/grregis/MuckScraper"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (MuckScraper)",
+              "url": "https://github.com/search?q=MuckScraper&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=MuckScraper"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=MuckScraper"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: MuckScraper 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=MuckScraper+tutorial"
+            },
+            {
+              "label": "YouTube: MuckScraper 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=MuckScraper+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: MuckScraper (인기글 필터)",
+              "url": "https://x.com/search?q=MuckScraper+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=MuckScraper"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+MuckScraper"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=MuckScraper&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=MuckScraper&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=MuckScraper&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=MuckScraper"
+            }
+          ]
+        }
+      },
+      "generated_by": "gemini-2.5-flash (low)"
+    },
+    "8460c2f4d7bc32d2": {
+      "item_key": "8460c2f4d7bc32d2",
+      "title": "finaldie/auto-news",
+      "guide": {
+        "overview": "'finaldie/auto-news' (정보 수집·요약)를 내 업무 환경에 맞게 구축·응용하기 위한 기술 스택, 단계별 실행 로드맵, 참고 소스 및 영상/커뮤니티 링크 모음입니다.",
+        "tech_stack": [
+          "Python / REST·MCP API",
+          "Docker & Docker Compose (셀프호스팅 배포)",
+          "Gemini API (gemini-2.5-flash / gemini-helium)",
+          "SQLite 또는 PostgreSQL (이력·상태 저장)",
+          "FastAPI 또는 Next.js/Streamlit (대시보드 UI)"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 구조 파악: 'finaldie/auto-news' README와 docker-compose.yml / .env.example을 먼저 확인합니다.",
+          "2단계 · 로컬 샌드박스 실행: Docker 또는 가상환경에서 샘플 데이터로 기본 UI와 API 연결을 검증합니다.",
+          "3단계 · 개인화 소스 연결: 자주 보는 RSS/GitHub/이메일/노션/슬랙 웹훅을 입력 소스로 붙입니다.",
+          "4단계 · 주간 스케줄링 자동화: Cron 또는 Windows 작업 스케줄러로 주기적 수집·요약을 자동 실행합니다."
+        ],
+        "starter_prompts": [
+          "'finaldie/auto-news'와 유사한 기능을 Python FastAPI + SQLite + Gemini API로 최소 기능 제품(MVP) 형태로 설계해줘.",
+          "이 도구를 주 1회 자동 실행해 결과를 요약하고 대시보드 JSON으로 저장하는 아키텍처를 그려줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Search)",
+              "url": "https://github.com/finaldie/auto-news"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (auto-news)",
+              "url": "https://github.com/search?q=auto-news&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=auto-news"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=auto-news"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: auto-news 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=auto-news+tutorial"
+            },
+            {
+              "label": "YouTube: auto-news 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=auto-news+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: auto-news (인기글 필터)",
+              "url": "https://x.com/search?q=auto-news+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=auto-news"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+auto-news"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=auto-news&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=auto-news&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=auto-news&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=auto-news"
+            }
+          ]
+        }
+      },
+      "generated_by": "규칙 기반 자동 가이드 (GEMINI_API_KEY 설정 시 LLM 맞춤 생성)"
+    },
+    "529b965fa2ab6575": {
+      "item_key": "529b965fa2ab6575",
+      "title": "JoachimVN/Personal-Dashboard",
+      "guide": {
+        "overview": "'JoachimVN/Personal-Dashboard' (개인 대시보드·포탈)를 내 업무 환경에 맞게 구축·응용하기 위한 기술 스택, 단계별 실행 로드맵, 참고 소스 및 영상/커뮤니티 링크 모음입니다.",
+        "tech_stack": [
+          "TypeScript / REST·MCP API",
+          "Docker & Docker Compose (셀프호스팅 배포)",
+          "Gemini API (gemini-2.5-flash / gemini-helium)",
+          "SQLite 또는 PostgreSQL (이력·상태 저장)",
+          "FastAPI 또는 Next.js/Streamlit (대시보드 UI)"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 구조 파악: 'JoachimVN/Personal-Dashboard' README와 docker-compose.yml / .env.example을 먼저 확인합니다.",
+          "2단계 · 로컬 샌드박스 실행: Docker 또는 가상환경에서 샘플 데이터로 기본 UI와 API 연결을 검증합니다.",
+          "3단계 · 개인화 소스 연결: 자주 보는 RSS/GitHub/이메일/노션/슬랙 웹훅을 입력 소스로 붙입니다.",
+          "4단계 · 주간 스케줄링 자동화: Cron 또는 Windows 작업 스케줄러로 주기적 수집·요약을 자동 실행합니다."
+        ],
+        "starter_prompts": [
+          "'JoachimVN/Personal-Dashboard'와 유사한 기능을 Python FastAPI + SQLite + Gemini API로 최소 기능 제품(MVP) 형태로 설계해줘.",
+          "이 도구를 주 1회 자동 실행해 결과를 요약하고 대시보드 JSON으로 저장하는 아키텍처를 그려줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Search)",
+              "url": "https://github.com/JoachimVN/Personal-Dashboard"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (Personal-Dashboard)",
+              "url": "https://github.com/search?q=Personal-Dashboard&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=Personal-Dashboard"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=Personal-Dashboard"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: Personal-Dashboard 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=Personal-Dashboard+tutorial"
+            },
+            {
+              "label": "YouTube: Personal-Dashboard 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=Personal-Dashboard+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: Personal-Dashboard (인기글 필터)",
+              "url": "https://x.com/search?q=Personal-Dashboard+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=Personal-Dashboard"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+Personal-Dashboard"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=Personal-Dashboard&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=Personal-Dashboard&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=Personal-Dashboard&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=Personal-Dashboard"
+            }
+          ]
+        }
+      },
+      "generated_by": "규칙 기반 자동 가이드 (GEMINI_API_KEY 설정 시 LLM 맞춤 생성)"
+    },
+    "12c7aef6e38df850": {
+      "item_key": "12c7aef6e38df850",
+      "title": "knrdl/hubleys-dashboard",
+      "guide": {
+        "overview": "'knrdl/hubleys-dashboard' (개인 대시보드·포탈)를 내 업무 환경에 맞게 구축·응용하기 위한 기술 스택, 단계별 실행 로드맵, 참고 소스 및 영상/커뮤니티 링크 모음입니다.",
+        "tech_stack": [
+          "TypeScript / REST·MCP API",
+          "Docker & Docker Compose (셀프호스팅 배포)",
+          "Gemini API (gemini-2.5-flash / gemini-helium)",
+          "SQLite 또는 PostgreSQL (이력·상태 저장)",
+          "FastAPI 또는 Next.js/Streamlit (대시보드 UI)"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 구조 파악: 'knrdl/hubleys-dashboard' README와 docker-compose.yml / .env.example을 먼저 확인합니다.",
+          "2단계 · 로컬 샌드박스 실행: Docker 또는 가상환경에서 샘플 데이터로 기본 UI와 API 연결을 검증합니다.",
+          "3단계 · 개인화 소스 연결: 자주 보는 RSS/GitHub/이메일/노션/슬랙 웹훅을 입력 소스로 붙입니다.",
+          "4단계 · 주간 스케줄링 자동화: Cron 또는 Windows 작업 스케줄러로 주기적 수집·요약을 자동 실행합니다."
+        ],
+        "starter_prompts": [
+          "'knrdl/hubleys-dashboard'와 유사한 기능을 Python FastAPI + SQLite + Gemini API로 최소 기능 제품(MVP) 형태로 설계해줘.",
+          "이 도구를 주 1회 자동 실행해 결과를 요약하고 대시보드 JSON으로 저장하는 아키텍처를 그려줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Topic (personal-dashboard))",
+              "url": "https://github.com/knrdl/hubleys-dashboard"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (hubleys-dashboard)",
+              "url": "https://github.com/search?q=hubleys-dashboard&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=hubleys-dashboard"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=hubleys-dashboard"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: hubleys-dashboard 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=hubleys-dashboard+tutorial"
+            },
+            {
+              "label": "YouTube: hubleys-dashboard 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=hubleys-dashboard+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: hubleys-dashboard (인기글 필터)",
+              "url": "https://x.com/search?q=hubleys-dashboard+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=hubleys-dashboard"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+hubleys-dashboard"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=hubleys-dashboard&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=hubleys-dashboard&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=hubleys-dashboard&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=hubleys-dashboard"
+            }
+          ]
+        }
+      },
+      "generated_by": "규칙 기반 자동 가이드 (GEMINI_API_KEY 설정 시 LLM 맞춤 생성)"
+    },
+    "7ee03312b8260649": {
+      "item_key": "7ee03312b8260649",
+      "title": "ANABHAY-VENTURES/news-dash",
+      "guide": {
+        "overview": "'ANABHAY-VENTURES/news-dash' (개인 대시보드·포탈)를 내 업무 환경에 맞게 구축·응용하기 위한 기술 스택, 단계별 실행 로드맵, 참고 소스 및 영상/커뮤니티 링크 모음입니다.",
+        "tech_stack": [
+          "JavaScript / REST·MCP API",
+          "Docker & Docker Compose (셀프호스팅 배포)",
+          "Gemini API (gemini-2.5-flash / gemini-helium)",
+          "SQLite 또는 PostgreSQL (이력·상태 저장)",
+          "FastAPI 또는 Next.js/Streamlit (대시보드 UI)"
+        ],
+        "implementation_steps": [
+          "1단계 · 저장소 구조 파악: 'ANABHAY-VENTURES/news-dash' README와 docker-compose.yml / .env.example을 먼저 확인합니다.",
+          "2단계 · 로컬 샌드박스 실행: Docker 또는 가상환경에서 샘플 데이터로 기본 UI와 API 연결을 검증합니다.",
+          "3단계 · 개인화 소스 연결: 자주 보는 RSS/GitHub/이메일/노션/슬랙 웹훅을 입력 소스로 붙입니다.",
+          "4단계 · 주간 스케줄링 자동화: Cron 또는 Windows 작업 스케줄러로 주기적 수집·요약을 자동 실행합니다."
+        ],
+        "starter_prompts": [
+          "'ANABHAY-VENTURES/news-dash'와 유사한 기능을 Python FastAPI + SQLite + Gemini API로 최소 기능 제품(MVP) 형태로 설계해줘.",
+          "이 도구를 주 1회 자동 실행해 결과를 요약하고 대시보드 JSON으로 저장하는 아키텍처를 그려줘."
+        ],
+        "links": {
+          "sources": [
+            {
+              "label": "원본 페이지 (GitHub Search)",
+              "url": "https://github.com/ANABHAY-VENTURES/news-dash"
+            },
+            {
+              "label": "GitHub 유사 구현 검색 (news-dash)",
+              "url": "https://github.com/search?q=news-dash&type=repositories"
+            },
+            {
+              "label": "n8n 유사 워크플로우 검색",
+              "url": "https://n8n.io/workflows/?search=news-dash"
+            },
+            {
+              "label": "awesome-selfhosted (대시보드/자동화 모음)",
+              "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            {
+              "label": "Hugging Face Spaces 유사 데모",
+              "url": "https://huggingface.co/spaces?search=news-dash"
+            }
+          ],
+          "youtube": [
+            {
+              "label": "YouTube: news-dash 튜토리얼",
+              "url": "https://www.youtube.com/results?search_query=news-dash+tutorial"
+            },
+            {
+              "label": "YouTube: news-dash 아키텍처·설치 가이드",
+              "url": "https://www.youtube.com/results?search_query=news-dash+setup+architecture"
+            },
+            {
+              "label": "YouTube: 나만의 AI 대시보드·업무 자동화",
+              "url": "https://www.youtube.com/results?search_query=personal+AI+dashboard+n8n+agent+tutorial"
+            },
+            {
+              "label": "YouTube: MCP 서버 연동 실전 예제",
+              "url": "https://www.youtube.com/results?search_query=MCP+server+tutorial+AI+agent"
+            }
+          ],
+          "x_demos": [
+            {
+              "label": "X 데모: news-dash (인기글 필터)",
+              "url": "https://x.com/search?q=news-dash+min_faves%3A50&src=typed_query&f=top"
+            },
+            {
+              "label": "X: \"personal dashboard\" LLM 데모",
+              "url": "https://x.com/search?q=%22personal+dashboard%22+LLM+min_faves%3A100&src=typed_query&f=top"
+            },
+            {
+              "label": "X: 한국어 자동화 에이전트·바이브코딩",
+              "url": "https://x.com/search?q=%EC%9E%90%EB%8F%99%ED%99%94+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+MCP&src=typed_query&f=top"
+            }
+          ],
+          "communities": [
+            {
+              "label": "GeekNews (긱뉴스)",
+              "url": "https://news.hada.io/search?q=news-dash"
+            },
+            {
+              "label": "Hacker News (Show HN)",
+              "url": "https://hn.algolia.com/?q=Show+HN+news-dash"
+            },
+            {
+              "label": "Reddit r/selfhosted",
+              "url": "https://www.reddit.com/r/selfhosted/search/?q=news-dash&sort=top"
+            },
+            {
+              "label": "Reddit r/AI_Agents",
+              "url": "https://www.reddit.com/r/AI_Agents/search/?q=news-dash&sort=top"
+            },
+            {
+              "label": "Reddit r/n8n",
+              "url": "https://www.reddit.com/r/n8n/search/?q=news-dash&sort=top"
+            },
+            {
+              "label": "Product Hunt",
+              "url": "https://www.producthunt.com/search?q=news-dash"
+            }
+          ]
+        }
+      },
+      "generated_by": "규칙 기반 자동 가이드 (GEMINI_API_KEY 설정 시 LLM 맞춤 생성)"
     }
   }
 }
