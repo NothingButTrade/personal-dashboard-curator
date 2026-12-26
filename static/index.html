@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주간 AI 대시보드 · 에이전트 큐레이션 허브</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <h1>주간 AI 대시보드 · 에이전트 큐레이션</h1>
+          <p class="subtitle">Agent 1 (GitHub) + Agent 2 (워크플로우 템플릿) → Editor Agent 비판적 최종 심사</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <select id="runSelect" class="select-control" title="주차별 실행 이력 선택"></select>
+        <button id="modelInfoBtn" class="btn btn-ghost">🤖 모델 · 비용 비교</button>
+        <button id="runCrawlBtn" class="btn btn-primary">▶ 지금 크롤링 실행</button>
+      </div>
+    </header>
+
+    <div id="statusBanner" class="status-banner hidden">
+      <span class="spinner"></span>
+      <span id="statusMessage">크롤링 준비 중...</span>
+    </div>
+
+    <section class="summary-grid">
+      <div class="stat-card editorial-card">
+        <div class="card-label">
+          <span>EDITOR'S WEEKLY BRIEF</span>
+          <span id="weekBadge" class="badge badge-neutral">-</span>
+        </div>
+        <p id="editorialHeadline" class="editorial-headline">
+          데이터를 불러오는 중입니다. 아직 실행 기록이 없다면 우측 상단 "지금 크롤링 실행" 버튼을 눌러주세요.
+        </p>
+        <div id="modelChips" class="chip-row"></div>
+      </div>
+      <div class="stat-card kpi-card">
+        <div class="kpi-value" id="kpiAgent1">0</div>
+        <div class="kpi-label">1. GitHub 수집 후보</div>
+      </div>
+      <div class="stat-card kpi-card">
+        <div class="kpi-value" id="kpiAgent2">0</div>
+        <div class="kpi-label">2. 템플릿 수집 후보</div>
+      </div>
+      <div class="stat-card kpi-card accent">
+        <div class="kpi-value" id="kpiSPick">0</div>
+        <div class="kpi-label">S-Pick · 이번 주 필수</div>
+      </div>
+      <div class="stat-card kpi-card bookmark-kpi">
+        <div class="kpi-value" id="kpiBookmarks">0</div>
+        <div class="kpi-label">내 선택 / 북마크</div>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <div class="view-tabs">
+        <button class="tab-btn active" data-view="curated">에디터 최종 큐레이션</button>
+        <button class="tab-btn" data-view="raw">Agent 1·2 원본 평가 비교</button>
+      </div>
+      <div class="filters">
+        <select id="tierFilter" class="select-control">
+          <option value="ALL">등급: 전체</option>
+          <option value="S-Pick">S-Pick · 이번 주 필수</option>
+          <option value="A-Featured">A-Featured · 강력 추천</option>
+          <option value="B-Watchlist">B-Watchlist · 관심 후보</option>
+          <option value="Hold">Hold · 보류/참고</option>
+          <option value="BOOKMARKED">★ 내 선택 항목만</option>
+        </select>
+        <select id="sourceFilter" class="select-control">
+          <option value="ALL">소스: 전체 (1+2)</option>
+          <option value="github">1. GitHub</option>
+          <option value="template">2. 워크플로우·템플릿</option>
+        </select>
+        <select id="sortSelect" class="select-control">
+          <option value="rank">정렬: 에디터 배치 순</option>
+          <option value="total">정렬: 총점 높은 순</option>
+          <option value="tech">정렬: 기술 점수 순</option>
+          <option value="convenience">정렬: 편의성 점수 순</option>
+          <option value="completeness">정렬: 완성도 점수 순</option>
+        </select>
+        <input id="searchInput" type="search" class="search-input" placeholder="이름, 태그, 설명 검색..." />
+      </div>
+    </section>
+
+    <main id="itemsContainer" class="cards-grid"></main>
+    <main id="rawContainer" class="raw-table-wrap hidden"></main>
+  </div>
+
+  <!-- 구현 가이드 & 참고 소스/영상 모달 -->
+  <div id="guideModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="guideModal"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-accent">구현 가이드 · 참고 소스 &amp; 영상</span>
+          <h2 id="guideTitle">항목명</h2>
+          <p id="guideMeta" class="muted"></p>
+        </div>
+        <div class="modal-header-actions">
+          <button id="guideRefreshBtn" class="btn btn-ghost btn-sm">↻ 가이드 재생성</button>
+          <button class="icon-btn" data-close="guideModal" aria-label="닫기">✕</button>
+        </div>
+      </div>
+      <div id="guideBody" class="modal-body">
+        <p class="muted">구현 가이드를 불러오는 중...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 모델 & 비용 비교 모달 -->
+  <div id="modelModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="modelModal"></div>
+    <div class="modal-panel modal-sm">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-neutral">에이전트 LLM 아키텍처</span>
+          <h2>모델 구성 · 비용 비교</h2>
+        </div>
+        <button class="icon-btn" data-close="modelModal" aria-label="닫기">✕</button>
+      </div>
+      <div id="modelModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
