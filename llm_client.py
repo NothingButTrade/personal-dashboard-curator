@@ -14,6 +14,7 @@ from config import (
     GEMINI_API_KEY,
     MODEL_PRICING,
 )
+from token_tracker import extract_usage_from_rest, record_token_usage
 
 
 def is_llm_configured() -> bool:
@@ -107,6 +108,13 @@ def call_gemini_json(
                             if isinstance(out, dict) and out.get("text"):
                                 text += out["text"]
                     if text:
+                        record_token_usage(
+                            project="personal-dashboard-curator",
+                            stage=f"interactions_{thinking_level}",
+                            model=model,
+                            usage=extract_usage_from_rest(data),
+                            input_mode="text",
+                        )
                         return _extract_json(text)
         except Exception:
             pass  # Fallback to generateContent endpoint below
@@ -128,6 +136,13 @@ def call_gemini_json(
             resp = client.post(url, headers=headers, json=body)
             resp.raise_for_status()
             data = resp.json()
+            record_token_usage(
+                project="personal-dashboard-curator",
+                stage=f"generateContent_{thinking_level}",
+                model=model,
+                usage=extract_usage_from_rest(data),
+                input_mode="text",
+            )
             candidates = data.get("candidates") or []
             if not candidates:
                 return None

@@ -26,7 +26,7 @@ BASIC_THINKING_LEVEL = os.getenv("BASIC_THINKING_LEVEL", "low").strip()
 #   gemini-4-neon : $3.00 input / $15.00 output (paid tier only)
 # Default selects gemini-helium for best cost-efficiency with xhigh critical reasoning.
 EDITOR_LLM_MODEL = os.getenv("EDITOR_LLM_MODEL", "gemini-helium").strip()
-EDITOR_THINKING_LEVEL = os.getenv("EDITOR_THINKING_LEVEL", "xhigh").strip()
+EDITOR_THINKING_LEVEL = os.getenv("EDITOR_THINKING_LEVEL", "medium").strip()
 
 MODEL_PRICING = {
     "gemini-helium": {

@@ -43,14 +43,14 @@ jobs:
           BASIC_LLM_MODEL: gemini-2.5-flash
           BASIC_THINKING_LEVEL: low
           EDITOR_LLM_MODEL: gemini-helium
-          EDITOR_THINKING_LEVEL: xhigh
+          EDITOR_THINKING_LEVEL: medium
         run: python scheduler.py --run-now
 
       - name: Export static dashboard data (docs/data.json)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           EDITOR_LLM_MODEL: gemini-helium
-          EDITOR_THINKING_LEVEL: xhigh
+          EDITOR_THINKING_LEVEL: medium
         run: python export_static.py
 
       - name: Commit updated docs/data.json
